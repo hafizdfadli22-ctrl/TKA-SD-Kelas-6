@@ -771,6 +771,150 @@
       "a": 0,
       "source": "PDF TKA Bahasa Indonesia SD/MI 2026",
       "sourcePage": 6
+    },
+    {
+      "q": "Bacalah teks: SD Cahaya Nusantara mengadakan program Jumat Bersepeda. Pak Darto, penjaga sekolah, mengatur sepeda siswa di tempat parkir samping lapangan. Siapakah yang mengatur sepeda di tempat parkir?",
+      "o": [
+        "Pak Darto",
+        "Pak Yusuf",
+        "Kepala sekolah",
+        "Siswa kelas enam"
+      ],
+      "a": 0,
+      "source": "Drillo.id – Soal TKA Bahasa Indonesia SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/5263d122-e655-4382-95d5-0e3df03bff63/soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Bacalah teks: Sebelum berangkat, siswa memeriksa rem dan ban. Setelah itu, mereka memakai helm, bersepeda ke sekolah, lalu memarkir sepeda di samping lapangan. Urutan kegiatan yang benar adalah ...",
+      "o": [
+        "Memakai helm, memarkir sepeda, mengecek rem dan ban, lalu bersepeda",
+        "Mengecek rem dan ban, memakai helm, bersepeda ke sekolah, lalu memarkir sepeda",
+        "Bersepeda ke sekolah, mengecek rem dan ban, memakai helm, lalu memarkir sepeda",
+        "Mengecek rem dan ban, bersepeda, memakai helm, lalu memarkir sepeda"
+      ],
+      "a": 1,
+      "source": "Drillo.id – Soal TKA Bahasa Indonesia SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/5263d122-e655-4382-95d5-0e3df03bff63/soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Bacalah teks: Setelah program Jumat Bersepeda berjalan, jalan di depan SD Cahaya Nusantara tidak macet lagi. Sebelumnya banyak orang tua mengantar anak dengan mobil dan motor. Mengapa jalan tersebut kini tidak macet?",
+      "o": [
+        "Jalan diperlebar",
+        "Sekolah meliburkan siswa setiap Jumat",
+        "Kendaraan orang tua yang mengantar anak menjadi lebih sedikit",
+        "Semua orang tua dilarang datang ke sekolah"
+      ],
+      "a": 2,
+      "source": "Drillo.id – Soal TKA Bahasa Indonesia SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/5263d122-e655-4382-95d5-0e3df03bff63/soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Bacalah teks: Tia membuat kue pisang untuk Bu Rani. Ibu berpesan agar kue dipanggang selama 30 menit, tetapi Tia asyik menonton kartun hingga kue pertama gosong. Apa penyebab kue pertama gosong?",
+      "o": [
+        "Ibu salah memilih bahan",
+        "Oven di rumah rusak",
+        "Pisang yang digunakan busuk",
+        "Tia menonton kartun sehingga lupa mengecek oven"
+      ],
+      "a": 3,
+      "source": "Drillo.id – Soal TKA Bahasa Indonesia SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/5263d122-e655-4382-95d5-0e3df03bff63/soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Bacalah teks: Setelah cukup besar, ulat berhenti makan dan menggantung di ranting. Tubuhnya terbungkus kulit keras. Di dalamnya ulat berubah menjadi kupu-kupu. Dalam teks tersebut, kepompong berarti ...",
+      "o": [
+        "Bungkus berkulit keras tempat ulat berubah menjadi kupu-kupu",
+        "Telur kupu-kupu yang diletakkan di balik daun",
+        "Kulit ulat yang lepas saat berganti kulit",
+        "Bunga tempat kupu-kupu mengisap madu"
+      ],
+      "a": 0,
+      "source": "Drillo.id – Soal TKA Bahasa Indonesia SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/5263d122-e655-4382-95d5-0e3df03bff63/soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Bacalah teks: Kupu-kupu mengalami empat tahap kehidupan, yaitu telur, ulat, kepompong, lalu kupu-kupu dewasa. Urutan metamorfosis kupu-kupu yang benar adalah ...",
+      "o": [
+        "Ulat, telur, kepompong, kupu-kupu",
+        "Telur, kepompong, ulat, kupu-kupu",
+        "Kepompong, telur, ulat, kupu-kupu",
+        "Telur, ulat, kepompong, kupu-kupu"
+      ],
+      "a": 3,
+      "source": "Drillo.id – Soal TKA Bahasa Indonesia SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/5263d122-e655-4382-95d5-0e3df03bff63/soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Dalam puisi “Hujan Sore” terdapat ungkapan “Langit menangis sore ini”. Makna ungkapan tersebut adalah ...",
+      "o": [
+        "Langit menjadi gelap karena malam",
+        "Petir menyambar dengan keras",
+        "Hujan turun",
+        "Awan berwarna merah"
+      ],
+      "a": 2,
+      "source": "Drillo.id – Soal TKA Bahasa Indonesia SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/5263d122-e655-4382-95d5-0e3df03bff63/soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Bacalah teks: Dimas awalnya takut pada kucing. Setelah memakai topi ajaib dan membantu kucing Belang menemukan anaknya, Dimas tidak takut lagi dan setiap sore memberi Belang makanan. Perubahan sikap Dimas adalah ...",
+      "o": [
+        "Dari sayang pada kucing menjadi takut pada kucing",
+        "Dari rajin menjadi malas",
+        "Dari suka memakai topi menjadi tidak suka topi",
+        "Dari takut pada kucing menjadi sayang pada kucing"
+      ],
+      "a": 3,
+      "source": "Drillo.id – Soal TKA Bahasa Indonesia SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/5263d122-e655-4382-95d5-0e3df03bff63/soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Bacalah pengumuman: Penilaian Lomba Kebersihan Kelas dilakukan Kamis, 18 Desember 2026, antara pukul 08.00 dan 11.00. Kapan tim penilai akan datang?",
+      "o": [
+        "Senin saat upacara bendera",
+        "Setiap hari selama bulan Desember",
+        "Kamis, 18 Desember 2026, antara pukul 08.00 dan 11.00",
+        "Kamis, 18 Desember 2026, setelah pukul 11.00"
+      ],
+      "a": 2,
+      "source": "Drillo.id – Soal TKA Bahasa Indonesia SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/5263d122-e655-4382-95d5-0e3df03bff63/soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Dalam pengumuman lomba kebersihan kelas, peserta dilarang membeli hiasan mahal dan dianjurkan membuat hiasan dari barang bekas. Rencana yang tidak sesuai aturan adalah ...",
+      "o": [
+        "Membuat pot bunga dari botol bekas",
+        "Membeli bunga plastik mahal untuk menghias kelas",
+        "Menempel jadwal piket di dinding kelas",
+        "Menyediakan tempat sampah organik dan anorganik"
+      ],
+      "a": 1,
+      "source": "Drillo.id – Soal TKA Bahasa Indonesia SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/5263d122-e655-4382-95d5-0e3df03bff63/soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Bacalah teks: Tubuh yang kekurangan air mudah lelah, kepala terasa pusing, bibir menjadi kering, dan sulit berkonsentrasi saat belajar. Ide pokok paragraf tersebut adalah ...",
+      "o": [
+        "Akibat tubuh kekurangan air",
+        "Cara membawa botol minum",
+        "Jumlah air yang dibutuhkan anak",
+        "Bahaya minuman manis bagi gigi"
+      ],
+      "a": 0,
+      "source": "Drillo.id – Soal TKA Bahasa Indonesia SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/5263d122-e655-4382-95d5-0e3df03bff63/soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Bacalah teks: Anak yang selesai berolahraga pada siang panas dianjurkan minum air putih sedikit demi sedikit dan tidak menunggu haus. Tindakan yang paling sesuai adalah ...",
+      "o": [
+        "Minum dua botol minuman manis sekaligus",
+        "Menahan minum sampai pulang sekolah",
+        "Minum air putih sedikit demi sedikit dari botol minum",
+        "Minum hanya jika kepala terasa pusing"
+      ],
+      "a": 2,
+      "source": "Drillo.id – Soal TKA Bahasa Indonesia SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/5263d122-e655-4382-95d5-0e3df03bff63/soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf"
     }
   ],
   "MTK": [
@@ -1279,8 +1423,56 @@
       "a": 2,
       "source": "PDF TKA Matematika SD/MI 2026",
       "sourcePage": 6
+    },
+    {
+      "q": "Sebanyak 150 karung beras akan dibagikan tanpa sisa kepada keluarga. Setiap keluarga harus menerima jumlah karung utuh yang sama. Manakah jumlah keluarga yang TIDAK mungkin menerima bantuan?",
+      "o": [
+        "30 keluarga",
+        "25 keluarga",
+        "20 keluarga",
+        "15 keluarga"
+      ],
+      "a": 2,
+      "source": "Drillo.id – Soal TKA Matematika SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/55599e75-1d74-4bf5-af08-1228c18f7762/soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Kincir air B menghasilkan 82 Wh listrik setiap hari. Selama dua hari, sebagian energi digunakan warga dan tersisa 13 Wh. Berapa energi yang telah digunakan?",
+      "o": [
+        "146 Wh",
+        "151 Wh",
+        "162 Wh",
+        "175 Wh"
+      ],
+      "a": 1,
+      "source": "Drillo.id – Soal TKA Matematika SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/55599e75-1d74-4bf5-af08-1228c18f7762/soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Manakah hasil pengukuran yang TIDAK masuk akal?",
+      "o": [
+        "Tinggi tiang bendera sekolah 8 meter",
+        "Jarak rumah ke sekolah 30 milimeter",
+        "Lebar buku tulis sekitar 20 sentimeter",
+        "Panjang pensil sekitar 15 sentimeter"
+      ],
+      "a": 1,
+      "source": "Drillo.id – Soal TKA Matematika SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/55599e75-1d74-4bf5-af08-1228c18f7762/soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Linda datang ke laundry setiap 8 hari, sedangkan Vidya setiap 6 hari. Jika mereka datang bersamaan hari ini, berapa hari lagi mereka akan datang bersamaan kembali?",
+      "o": [
+        "12 hari",
+        "18 hari",
+        "24 hari",
+        "48 hari"
+      ],
+      "a": 2,
+      "source": "Drillo.id – Soal TKA Matematika SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/55599e75-1d74-4bf5-af08-1228c18f7762/soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf"
     }
   ],
-  "version": 5,
+  "version": 6,
   "updatedAt": "2026-12-20"
 }
