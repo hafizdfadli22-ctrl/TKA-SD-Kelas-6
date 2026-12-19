@@ -651,6 +651,66 @@
       "a": 0,
       "source": "Drillo.id – Soal TKA Bahasa Indonesia SD Kelas 6",
       "sourceUrl": "https://cdn.drillo.id/blog-file/5263d122-e655-4382-95d5-0e3df03bff63/soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Makna ungkapan “tutup mata” dalam dialog tentang sampah plastik adalah ...",
+      "o": [
+        "mengabaikan masalah sampah di sekitar",
+        "melupakan semua isu lingkungan",
+        "menumpuk plastik bekas pakai",
+        "meningkatkan pencemaran tanah"
+      ],
+      "a": 0,
+      "source": "PDF TKA Bahasa Indonesia SD/MI 2026",
+      "sourcePage": 9
+    },
+    {
+      "q": "Bagaimana cara keluarga Adit dan Danu pergi ke Pulau Kemaro pada kunjungan pertama mereka?",
+      "o": [
+        "Menyeberangi jembatan ponton dengan mobil",
+        "Melewati jembatan ponton dengan berjalan kaki",
+        "Menggunakan kapal dari bawah Jembatan Musi",
+        "Melewati Jembatan Musi dengan berjalan kaki"
+      ],
+      "a": 2,
+      "source": "PDF TKA Bahasa Indonesia SD/MI 2026",
+      "sourcePage": 18
+    },
+    {
+      "q": "Apa hasil yang diharapkan dari sistem pengolahan sampah yang baik dalam teks tentang kota berkelanjutan?",
+      "o": [
+        "Kota menjadi bersih",
+        "Air menjadi melimpah",
+        "Udara menjadi sejuk",
+        "Waktu menjadi lebih efisien"
+      ],
+      "a": 0,
+      "source": "PDF TKA Bahasa Indonesia SD/MI 2026",
+      "sourcePage": 24
+    },
+    {
+      "q": "Bagaimana sikap Kamal setelah mendapat teguran dan diajak ikut melaut oleh Yunus?",
+      "o": [
+        "Tersadar untuk rajin melaut setiap hari",
+        "Bersemangat melaut bersama seluruh warga",
+        "Serius memperbaiki kapal, tetapi tidak melaut",
+        "Membuktikan kepada warga bahwa ia paling hebat"
+      ],
+      "a": 0,
+      "source": "PDF TKA Bahasa Indonesia SD/MI 2026",
+      "sourcePage": 33
+    },
+    {
+      "q": "Bagaimana sifat Lianne yang ditunjukkan dalam cerita tentang bakat menggambar?",
+      "o": [
+        "Rajin belajar matematika hingga menjadi juara",
+        "Gemar berolahraga karena rutin bermain basket",
+        "Pantang menyerah dengan terus mengasah bakat menggambarnya",
+        "Lapang dada karena menerima bahwa dirinya tidak punya kelebihan"
+      ],
+      "a": 2,
+      "source": "PDF TKA Bahasa Indonesia SD/MI 2026",
+      "sourcePage": 36
     }
   ],
   "MTK": [
@@ -1099,8 +1159,32 @@
       "a": 2,
       "source": "Drillo.id – Soal TKA Matematika SD Kelas 6",
       "sourceUrl": "https://cdn.drillo.id/blog-file/55599e75-1d74-4bf5-af08-1228c18f7762/soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Dalam satu porsi ikan salmon terdapat 20 gram protein. Jika satu sajian mengandung 80 gram protein, berapa porsi salmon yang disajikan?",
+      "o": [
+        "8 porsi",
+        "6 porsi",
+        "4 porsi",
+        "2 porsi"
+      ],
+      "a": 2,
+      "source": "PDF TKA Matematika SD/MI 2026",
+      "sourcePage": 11
+    },
+    {
+      "q": "Keset jenis 2 berbentuk persegi panjang. Jika hiasan dipasang pada setiap sudut keset, berapa hiasan yang dibutuhkan untuk satu keset?",
+      "o": [
+        "2 hiasan",
+        "4 hiasan",
+        "5 hiasan",
+        "6 hiasan"
+      ],
+      "a": 1,
+      "source": "PDF TKA Matematika SD/MI 2026",
+      "sourcePage": 25
     }
   ],
-  "version": 4,
-  "updatedAt": "2026-12-19"
+  "version": 5,
+  "updatedAt": "2026-12-20"
 }
