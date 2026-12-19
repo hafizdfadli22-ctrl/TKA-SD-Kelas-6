@@ -1,11 +1,10 @@
-# TKA SD Kelas 6
+# TKA SD Kelas 6 — proyek awal Android
 
-Aplikasi latihan TKA SD kelas 6 untuk Android.
+Proyek awal Android berbasis Java WebView untuk latihan Bahasa Indonesia dan Matematika.
+Build APK dilakukan melalui GitHub Actions.
 
-- Matematika: 30 soal, 75 menit.
-- Bahasa Indonesia: 30 soal, 75 menit.
-- Penilaian otomatis, pembahasan, dan riwayat lokal.
-- Bukan aplikasi resmi pemerintah atau bank soal resmi.
+## Build
+Jalankan workflow **Build APK** pada tab Actions, lalu unduh artifact `TKA-SD-Kelas-6-debug`.
 
-## Build APK
-Buka tab Actions → Build APK → Run workflow. Setelah selesai, unduh artifact `TKA-SD-Kelas-6-APK`.
+## Catatan
+Ini masih prototipe offline. Bank soal contoh belum merupakan bank soal resmi. Login guru/siswa, kelas, sinkronisasi Supabase, pembaruan bank soal online, pembahasan lengkap, dan validasi kisi-kisi resmi perlu ditambahkan pada tahap berikutnya.

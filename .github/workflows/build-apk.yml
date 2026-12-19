@@ -3,24 +3,32 @@ on:
   workflow_dispatch:
   push:
     branches: [ main ]
+    paths:
+      - 'app/**'
+      - '*.gradle'
+      - 'gradle.properties'
+      - '.github/workflows/build-apk.yml'
 permissions:
   contents: read
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
-      - uses: android-actions/setup-android@v3
-      - name: Extract Android project
-        run: unzip -o TKA_SD_Kelas_6_Proyek_Android.zip -d .
-      - name: Build debug APK
-        run: gradle --no-daemon -p tka_android assembleDebug
-      - uses: actions/upload-artifact@v4
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
         with:
-          name: TKA-SD-Kelas-6-APK
-          path: tka_android/app/build/outputs/apk/debug/app-debug.apk
-          retention-days: 30
+          gradle-version: '8.9'
+      - name: Build debug APK
+        run: gradle assembleDebug
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: TKA-SD-Kelas-6-debug
+          path: app/build/outputs/apk/debug/app-debug.apk
