@@ -54,7 +54,8 @@ main{max-width:560px;margin:0 auto;padding:0 15px 92px}
 #teacherHome,#parentHome{padding-bottom:8px}
 #teacherHome>.secondary,#parentHome>.secondary{width:100%}
 @media(min-width:600px){body{background:#eaf0f7}main{background:#f7f9fc;min-height:100vh;box-shadow:0 0 35px #17324d10}.bottom-nav{box-shadow:0 -5px 20px #102b4b0d}}
-\n</style>
+\n.question-media{width:100%;margin:12px 0 18px}.question-figure{margin:0;padding:8px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:14px;text-align:center}.question-figure img{display:block;width:100%;height:auto;max-height:420px;object-fit:contain;border-radius:9px;margin:auto}.question-figure .muted{padding:18px}
+</style>
 <style id="tka-reference-design">
 :root{--navy:#123f79;--blue:#1769bd;--green:#07965f;--purple:#7650bf;--ink:#18314d;--muted:#718096}
 body{background:#f4f7fc;color:var(--ink);font-family:Inter,Arial,sans-serif}
@@ -209,7 +210,7 @@ body{background:#edf6ff;color:#17324f}
 <section id="guide" class="card hidden"><div class="row"><h2>Petunjuk penggunaan</h2><button class="secondary" onclick="backHome()">Kembali</button></div><ol><li>Masukkan nama peserta pada dashboard.</li><li>Pilih Bahasa Indonesia atau Matematika.</li><li>Jawab setiap soal. Gunakan tombol Sebelumnya dan Berikutnya untuk berpindah.</li><li>Waktu pengerjaan adalah 75 menit.</li><li>Tekan Selesaikan untuk melihat nilai. Riwayat tersimpan pada perangkat yang digunakan.</li></ol><p class="muted">Soal merupakan latihan mandiri yang disusun mengikuti cakupan kompetensi, bukan naskah rahasia ujian resmi.</p></section>
 <section id="quiz" class="card hidden">
 <div class="row"><b id="subject"></b><span id="timer">75:00</span></div>
-<p id="progress" class="muted"></p><h3 id="question"></h3><div id="options"></div>
+<p id="progress" class="muted"></p><h3 id="question"></h3><div id="questionMedia" class="question-media"></div><div id="options"></div>
 <div class="row"><button class="secondary" onclick="prev()">Sebelumnya</button><button onclick="next()">Berikutnya</button></div>
 </section>
 <section id="result" class="card hidden"><div class="result-mark">✓</div><h2>Hasil latihan</h2><h3 id="score"></h3><p id="detail"></p><button onclick="backHome()">Kembali ke Dashboard</button></section>
