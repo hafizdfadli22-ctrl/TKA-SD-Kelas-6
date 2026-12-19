@@ -15,10 +15,12 @@ jobs:
           distribution: temurin
           java-version: '17'
       - uses: android-actions/setup-android@v3
+      - name: Extract Android project
+        run: unzip -o TKA_SD_Kelas_6_Proyek_Android.zip -d .
       - name: Build debug APK
-        run: gradle --no-daemon assembleDebug
+        run: gradle --no-daemon -p tka_android assembleDebug
       - uses: actions/upload-artifact@v4
         with:
           name: TKA-SD-Kelas-6-APK
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: tka_android/app/build/outputs/apk/debug/app-debug.apk
           retention-days: 30
