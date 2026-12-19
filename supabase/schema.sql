@@ -168,11 +168,34 @@ using (exists (select 1 from public.exams e where e.id = exam_id and (e.teacher_
 -- Answers: murid hanya mengakses jawaban milik attempt sendiri; guru pemilik ujian dapat melihat.
 drop policy if exists "student manages own answers" on public.answers;
 create policy "student manages own answers" on public.answers for all to authenticated
-using (exists (select 1 from public.attempts a where a.id = attempt_id and a.student_id = auth.uid()))
-with check (exists (select 1 from public.attempts a where a.id = attempt_id and a.student_id = auth.uid()));
+using (exists (select 1 from public.attempts a join public.questions q on q.exam_id = a.exam_id
+  where a.id = attempt_id and a.student_id = auth.uid() and q.id = question_id))
+with check (exists (select 1 from public.attempts a join public.questions q on q.exam_id = a.exam_id
+  where a.id = attempt_id and a.student_id = auth.uid() and q.id = question_id));
 drop policy if exists "teacher reads class answers" on public.answers;
 create policy "teacher reads class answers" on public.answers for select to authenticated
 using (exists (select 1 from public.attempts a join public.exams e on e.id = a.exam_id
   where a.id = attempt_id and (e.teacher_id = auth.uid() or public.my_role() = 'admin')));
 
 grant select, insert, update, delete on public.classes, public.exams, public.questions, public.attempts, public.answers to authenticated;
+
+
+-- Murid tidak boleh mengubah nilai/skor dari browser. Penghitungan nilai
+-- harus dilakukan oleh fungsi backend tepercaya pada tahap integrasi berikutnya.
+create or replace function public.prevent_client_score_edit()
+returns trigger language plpgsql security definer set search_path = public
+as $$
+begin
+  if auth.uid() is not null and auth.uid() = old.student_id then
+    new.score := old.score;
+    new.correct_count := old.correct_count;
+    new.total_questions := old.total_questions;
+  end if;
+  return new;
+end;
+$$;
+
+drop trigger if exists protect_attempt_score on public.attempts;
+create trigger protect_attempt_score
+before update on public.attempts
+for each row execute procedure public.prevent_client_score_edit();
