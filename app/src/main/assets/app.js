@@ -77,7 +77,7 @@ clearInterval(tick);tick=setInterval(()=>{remaining--;$('timer').textContent=Mat
 }catch(e){alert('Gagal mengambil soal online. Periksa koneksi internet lalu coba lagi.\\n'+e.message)}
 finally{btns.forEach(b=>b.disabled=false)}
 }
-function render(){let q=questions[idx];$('progress').textContent=`Soal ${idx+1} dari ${questions.length}`;$('question').textContent=q.q;let box=$('options');box.innerHTML='';
+function render(){let q=questions[idx];$('progress').textContent=`Soal ${idx+1} dari ${questions.length}`;$('question').textContent=q.q;let media=$('questionMedia');if(media){media.innerHTML='';const src=q.imageUrl||q.image||q.img;if(src){const figure=document.createElement('figure');figure.className='question-figure';const img=document.createElement('img');img.src=src;img.alt=q.imageAlt||'Gambar pendukung soal';img.loading='eager';img.onerror=()=>{figure.innerHTML='<p class="muted">Gambar soal tidak dapat dimuat. Periksa koneksi internet.</p>';};figure.appendChild(img);media.appendChild(figure);}}let box=$('options');box.innerHTML='';
 q.o.forEach((v,i)=>{let b=document.createElement('button');b.className='option'+(answers[idx]===i?' selected':'');b.textContent=String.fromCharCode(65+i)+'. '+v;b.onclick=()=>{answers[idx]=i;render()};box.appendChild(b)})}
 function next(){if(idx<questions.length-1){idx++;render()}else if(confirm('Selesaikan latihan sekarang?'))finish()}
 function prev(){if(idx>0){idx--;render()}}
