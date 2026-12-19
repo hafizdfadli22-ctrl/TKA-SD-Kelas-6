@@ -1471,8 +1471,80 @@
       "a": 2,
       "source": "Drillo.id – Soal TKA Matematika SD Kelas 6",
       "sourceUrl": "https://cdn.drillo.id/blog-file/55599e75-1d74-4bf5-af08-1228c18f7762/soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Pak Bayu dan keluarganya menempuh perjalanan dari Yogyakarta ke Semarang sejauh 140 km. Kecepatan rata-rata mobil 80 km/jam. Mereka berangkat pukul 06.00 dan berhenti selama 15 menit untuk membeli oleh-oleh. Pukul berapa mereka tiba di Semarang?",
+      "o": [
+        "07.30",
+        "07.45",
+        "08.00",
+        "08.15"
+      ],
+      "a": 2,
+      "source": "Pusmendik Kemendikdasmen – Kerangka TKA SD",
+      "sourceUrl": "https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/"
+    },
+    {
+      "q": "Ibu membeli 3 kg buah. Dua buah alpukat memiliki berat total 1,25 kg, sedangkan sisanya adalah 7 buah mangga dengan berat sama. Berapa berat satu buah mangga?",
+      "o": [
+        "0,20 kg",
+        "0,25 kg",
+        "0,30 kg",
+        "0,35 kg"
+      ],
+      "a": 1,
+      "source": "Pusmendik Kemendikdasmen – Kerangka TKA SD",
+      "sourceUrl": "https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/"
+    },
+    {
+      "q": "Tiga sekolah berolahraga di lapangan yang sama. SD Cerdas setiap 2 minggu, SD Pelita setiap 3 minggu, dan SD Mentari setiap 4 minggu. Jika hari ini mereka berolahraga bersama, berapa minggu lagi mereka akan bertemu bersama?",
+      "o": [
+        "6 minggu",
+        "8 minggu",
+        "10 minggu",
+        "12 minggu"
+      ],
+      "a": 3,
+      "source": "Pusmendik Kemendikdasmen – Kerangka TKA SD",
+      "sourceUrl": "https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/"
+    },
+    {
+      "q": "Dio memiliki batang rotan sepanjang 320 cm. Batang itu dipotong menjadi stik pewangi ruangan yang masing-masing panjangnya 15 cm sebanyak mungkin. Berapa panjang sisa rotan?",
+      "o": [
+        "2 cm",
+        "5 cm",
+        "10 cm",
+        "15 cm"
+      ],
+      "a": 1,
+      "source": "Pusmendik Kemendikdasmen – Kerangka TKA SD",
+      "sourceUrl": "https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/"
+    },
+    {
+      "q": "Perpustakaan mengadakan kegiatan membaca untuk 3 kelas. Kelas A diikuti 28 siswa, kelas B 36 siswa, dan kelas C 32 siswa. Setiap siswa mendapat 3 buku. Jika satu dus berisi 24 buku, berapa dus buku yang dibutuhkan?",
+      "o": [
+        "10 dus",
+        "11 dus",
+        "12 dus",
+        "13 dus"
+      ],
+      "a": 2,
+      "source": "Pusmendik Kemendikdasmen – Kerangka TKA SD",
+      "sourceUrl": "https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/"
+    },
+    {
+      "q": "Rani berangkat dari rumah pukul 07.25. Perjalanan ke sanggar memerlukan 45 menit. Ia belajar menari selama 1 jam 35 menit, lalu beristirahat 20 menit sebelum pulang. Pukul berapa Rani meninggalkan sanggar?",
+      "o": [
+        "09.45",
+        "09.55",
+        "10.00",
+        "10.05"
+      ],
+      "a": 3,
+      "source": "Pusmendik Kemendikdasmen – Kerangka TKA SD",
+      "sourceUrl": "https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/"
     }
   ],
-  "version": 6,
+  "version": 7,
   "updatedAt": "2026-12-20"
 }
