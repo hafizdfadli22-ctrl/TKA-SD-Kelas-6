@@ -711,6 +711,66 @@
       "a": 2,
       "source": "PDF TKA Bahasa Indonesia SD/MI 2026",
       "sourcePage": 36
+    },
+    {
+      "q": "Apa makna istilah “permata tersembunyi” pada teks tentang Hutan Mangrove Kulon Progo?",
+      "o": [
+        "Tempat indah yang belum banyak dikenal orang",
+        "Tempat yang selalu sulit dijangkau",
+        "Tempat yang hanya boleh dikunjungi peneliti",
+        "Tempat yang tidak memiliki daya tarik"
+      ],
+      "a": 0,
+      "source": "PDF TKA Bahasa Indonesia SD/MI 2026",
+      "sourcePage": 4
+    },
+    {
+      "q": "Bentuk apa yang ditiru Giga ketika bermain dengan Heksagonal dalam cerita Giga si Segitiga?",
+      "o": [
+        "Bunga",
+        "Pohon cemara",
+        "Gunung",
+        "Atap rumah"
+      ],
+      "a": 0,
+      "source": "PDF TKA Bahasa Indonesia SD/MI 2026",
+      "sourcePage": 14
+    },
+    {
+      "q": "Apa yang dibuat Giga saat bermain bersama Pasukan Kotak?",
+      "o": [
+        "Roket dan menara",
+        "Bunga dan pohon cemara",
+        "Gunung dan atap rumah",
+        "Kipas angin dan bendera"
+      ],
+      "a": 0,
+      "source": "PDF TKA Bahasa Indonesia SD/MI 2026",
+      "sourcePage": 16
+    },
+    {
+      "q": "Apa yang membuat tokoh “Aku” senang dalam cerita tentang hujan meteor?",
+      "o": [
+        "Menonton hujan meteor bersama ayahnya",
+        "Menulis buku harian sendirian",
+        "Melihat hujan dari dalam rumah",
+        "Membeli teleskop baru"
+      ],
+      "a": 0,
+      "source": "PDF TKA Bahasa Indonesia SD/MI 2026",
+      "sourcePage": 12
+    },
+    {
+      "q": "Mengapa bakwan disebut makanan unik berdasarkan teks?",
+      "o": [
+        "Dipengaruhi budaya lain dan memiliki nama berbeda di berbagai daerah",
+        "Selalu dibuat dengan bahan yang sama di semua daerah",
+        "Hanya dikenal di Pulau Jawa",
+        "Berasal dari satu jenis sayuran saja"
+      ],
+      "a": 0,
+      "source": "PDF TKA Bahasa Indonesia SD/MI 2026",
+      "sourcePage": 6
     }
   ],
   "MTK": [
@@ -1183,6 +1243,42 @@
       "a": 1,
       "source": "PDF TKA Matematika SD/MI 2026",
       "sourcePage": 25
+    },
+    {
+      "q": "Berdasarkan data kapasitas pembangkit listrik, PLTU menghasilkan 1/2 dari total listrik, PLTA 0,075, PLTG 5%, PLTGU 30%, dan PLTD 3/40. Pembangkit yang menghasilkan listrik terbesar adalah ...",
+      "o": [
+        "PLTA",
+        "PLTG",
+        "PLTU",
+        "PLTGU"
+      ],
+      "a": 2,
+      "source": "PDF TKA Matematika SD/MI 2026",
+      "sourcePage": 2
+    },
+    {
+      "q": "Desa memiliki persediaan 1.500 kg beras. Beras dikemas dalam karung jenis B yang masing-masing berisi 3 kg. Jika 450 keluarga masing-masing menerima satu karung, berapa karung yang tersisa?",
+      "o": [
+        "500 karung",
+        "300 karung",
+        "150 karung",
+        "50 karung"
+      ],
+      "a": 3,
+      "source": "PDF TKA Matematika SD/MI 2026",
+      "sourcePage": 4
+    },
+    {
+      "q": "Hasil dari 3/25 × 3 7/6 + 135 : 15 adalah ...",
+      "o": [
+        "2 1/2",
+        "9 1/30",
+        "9 1/2",
+        "32/225"
+      ],
+      "a": 2,
+      "source": "PDF TKA Matematika SD/MI 2026",
+      "sourcePage": 6
     }
   ],
   "version": 5,
