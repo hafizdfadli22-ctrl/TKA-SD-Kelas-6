@@ -86,3 +86,15 @@ const sync=document.createElement('p');sync.className='muted';sync.textContent='
 try{await sendResultToCloud(record);sync.textContent='✓ Hasil berhasil tersimpan online dan dapat dipantau guru/orang tua.';sync.style.color='#15803d';}
 catch(e){sync.textContent='! Hasil tersimpan di perangkat, tetapi gagal dikirim online. Periksa koneksi dan konfigurasi Supabase. '+e.message;sync.style.color='#b45309';}}
 init();
+
+function showParentTab(tab){
+ const section=$('parentHome');
+ const panels={
+  beranda:'<h3>Ringkasan Perkembangan</h3><p>Berikut ringkasan hasil belajar anak.</p>',
+  anak:'<h3>Profil Anak</h3><p><b>Budi Pratama</b> · Kelas 6A</p><p>Status: Aktif belajar</p>',
+  nilai:'<h3>Ringkasan Nilai</h3><p>Bahasa Indonesia <b>92</b> · Sangat Baik</p><p>Matematika <b>88</b> · Baik Sekali</p>'
+ };
+ let old=section.querySelector('.parent-tab-detail');
+ if(!old){old=document.createElement('div');old.className='panel-card parent-tab-detail';section.insertBefore(old,section.querySelector('.secondary'))}
+ old.innerHTML=panels[tab]||panels.beranda;
+}
