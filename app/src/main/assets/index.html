@@ -108,6 +108,59 @@ main{max-width:520px;margin:0 auto;padding:0 14px 100px}
 .demo-note{font-size:10px;color:#9a6b22;text-align:center}
 @media(min-width:600px){body{background:#eaf0f7}main{background:#f8faff;min-height:100vh;box-shadow:0 0 35px #17324d10}}
 </style>
+
+<style id="tka-full-art-direction">
+:root{--tka-blue:#1255a4;--tka-green:#07965e;--tka-gold:#f6c84d;--tka-purple:#7650c4}
+body{background:#edf6ff;color:#17324f}
+#home{
+ background-image:linear-gradient(180deg,rgba(255,255,255,.06) 0%,rgba(255,255,255,.12) 42%,#f6f9ff 74%),url('wallpaper-tka.svg');
+ background-repeat:no-repeat;background-position:center top;background-size:100% 720px;
+ padding-top:0
+}
+#home .hero-brand{background:linear-gradient(180deg,rgba(224,245,255,.14),rgba(255,255,255,.24));border-radius:0;min-height:350px;justify-content:flex-start;padding-top:38px}
+#home .brand-mark{width:116px;height:116px;border-radius:31px;background:linear-gradient(145deg,#1b5db0,#072d68);border:4px solid #f5cc5b;box-shadow:0 12px 25px #123d6d55;color:white;position:relative}
+#home .brand-mark:before{content:"";position:absolute;inset:8px;border:2px solid #f6d56f;border-radius:24px;clip-path:polygon(0 0,100% 0,100% 70%,50% 100%,0 70%)}
+#home .brand-mark span{font-size:52px;z-index:1;filter:drop-shadow(0 2px 2px #001b44)}
+#home .brand-mark small{z-index:1;color:#ffd65e}
+#home .hero-brand h1{text-shadow:0 1px 0 #fff;font-size:29px;letter-spacing:.5px}
+#home .hero-brand p{font-weight:600}
+#home .hero-chip{background:#ffffffc9;border:1px solid #cce3f6;color:#245c91}
+#home .role-intro{margin:0 8px;padding:20px 10px 12px;background:#ffffffdc;border-radius:18px 18px 0 0}
+#home .role-grid{padding:0 8px 8px;background:#ffffffdc}
+#home .role-card{position:relative;overflow:hidden;min-height:120px;border-radius:20px;box-shadow:0 8px 20px #123c6a25;border:0;color:white}
+#home .role-card:after{content:"›";position:absolute;right:17px;top:50%;transform:translateY(-50%);width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#ffffffea;color:#1762a6;font-size:26px;font-weight:400}
+#home .role-card.teacher{background:linear-gradient(110deg,#1768bb,#2681df)}
+#home .role-card.student{background:linear-gradient(110deg,#078b57,#11aa6b)}
+#home .role-card.parent{background:linear-gradient(110deg,#6841b8,#8d5bd0)}
+#home .role-icon{width:70px;height:70px;flex-basis:70px;border-radius:50%;background:#ffffff20;border:2px solid #ffffff38;display:grid;place-items:center;font-size:37px}
+#home .role-copy{padding-right:25px}
+#home .role-copy b{font-size:19px;letter-spacing:.5px}
+#home .role-copy small{font-size:11px;max-width:230px}
+#home .role-copy em{display:none}
+#home .role-footer{margin:0 8px;background:#ffffffdc;border-radius:0 0 18px 18px;padding:17px}
+#home .role-footer:after{content:"Belajar • Ujian • Prestasi";font-weight:700;color:#245b91;font-size:12px}
+#studentHome,#teacherHome,#parentHome,#history,#guide,#quiz,#result{position:relative}
+#studentHome{background:linear-gradient(180deg,#e7f5ff 0,#f7f9fc 230px);margin:0 -14px;padding:0 14px 15px;border-radius:0 0 20px 20px}
+#studentHome .welcome{background:linear-gradient(100deg,rgba(0,129,89,.94),rgba(15,170,108,.91)),url('wallpaper-tka.svg') center 65%/cover;color:#fff;min-height:160px;border-radius:0 0 22px 22px;margin:0 -14px 15px;padding:22px}
+#studentHome .welcome .eyebrow{color:#c8ffe5}
+#studentHome .welcome h2{font-size:22px}
+#studentHome .stats .stat{background:linear-gradient(180deg,#fff,#f3f9ff);border-radius:17px}
+#studentHome .subject-card{background:linear-gradient(110deg,#fff,#f5faff);min-height:90px}
+#teacherHome,#parentHome{background:#f4f8fd;margin:0 -14px;padding:0 14px 18px;border-radius:0 0 20px 20px}
+#teacherHome .dash-hero{background:linear-gradient(110deg,rgba(12,75,151,.94),rgba(32,118,204,.88)),url('wallpaper-tka.svg') center 65%/cover}
+#parentHome .dash-hero{background:linear-gradient(110deg,rgba(91,54,170,.94),rgba(132,82,202,.88)),url('wallpaper-tka.svg') center 65%/cover}
+#teacherHome .panel-card,#parentHome .panel-card{background:linear-gradient(145deg,#fff,#f7fbff)}
+#quiz{background:linear-gradient(180deg,#e8f5ff 0,#fff 130px);border:1px solid #e0eaf5;box-shadow:0 10px 30px #16436c15}
+#quiz .row:first-child{background:#1458a6;color:white;margin:-20px -20px 18px;padding:18px 20px;border-radius:20px 20px 0 0}
+#quiz .option{border-radius:15px;border:1px solid #dfe8f1;box-shadow:0 3px 9px #16395d08}
+#quiz .option.selected{background:#e2f5e9;border:1px solid #7ac99a;color:#17663e}
+#result{background:linear-gradient(160deg,#e4f8ec,#fff 65%);border:1px solid #d7efe1;box-shadow:0 10px 30px #0b75431a}
+#result:before{content:"🏆";display:block;font-size:62px;margin:0 auto 10px}
+#result .result-mark{display:none}
+#history,#guide{background:linear-gradient(180deg,#eaf5ff,#fff 180px);border:1px solid #e3edf7}
+.bottom-nav{backdrop-filter:blur(14px);background:#ffffffed}
+@media(max-width:380px){#home .hero-brand{min-height:320px;padding-top:30px}#home .role-card{min-height:108px}#home .role-icon{width:58px;height:58px;flex-basis:58px}}
+</style>
 </head><body>
 <header><div class="top"><div><div class="eyebrow">PLATFORM LATIHAN DIGITAL</div><h1>TKA SD KELAS 6</h1><div class="sub">Tes Kemampuan Akademik SD/MI</div></div><div class="avatar">6</div></div></header>
 <main>
