@@ -15,22 +15,34 @@ input{padding:12px;border:1px solid #cbd5e1;border-radius:8px;width:100%;margin:
 .option.selected{border:2px solid #164e8a;background:#dbeafe}
 .hidden{display:none}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}
 </style></head><body>
-<header><h1>TKA SD Kelas 6</h1><div>Latihan Tes Kemampuan Akademik</div></header>
+<header><div class="top"><div><div class="eyebrow">PLATFORM LATIHAN DIGITAL</div><h1>TKA SD KELAS 6</h1><div class="sub">Tes Kemampuan Akademik SD/MI</div></div><div class="avatar">6</div></div></header>
 <main>
-<section id="home" class="card">
-<h2>Selamat datang!</h2><p>Latihan Bahasa Indonesia dan Matematika untuk kelas 6 SD/MI.</p>
-<label>Nama peserta</label><input id="nama" placeholder="Masukkan nama">
-<p class="muted">Setiap sesi latihan berdurasi 75 menit. Soal latihan disusun mandiri mengikuti cakupan kompetensi, bukan naskah rahasia ujian resmi.</p>
-<div class="row"><button onclick="start('BI')">Bahasa Indonesia</button><button onclick="start('MTK')">Matematika</button></div>
-<hr><p class="muted">Versi bank soal: <span id="version">1.0</span> · Mode lokal/offline</p>
+<section id="home">
+<div class="welcome card"><div class="eyebrow dark">DASHBOARD SISWA</div><h2>Selamat datang! 👋</h2><p>Siapkan dirimu untuk berlatih dan mengukur kemampuan akademik.</p><label for="nama">Nama peserta</label><input id="nama" placeholder="Masukkan nama lengkap" oninput="saveName()"><div class="muted">Kelas 6 SD/MI · Durasi latihan 75 menit</div></div>
+<div class="stats">
+<div class="stat card"><div class="stat-icon">📝</div><b id="totalTry">0</b><span>Latihan selesai</span></div>
+<div class="stat card"><div class="stat-icon">🏆</div><b id="bestScore">0</b><span>Nilai terbaik</span></div>
+<div class="stat card"><div class="stat-icon">📚</div><b>2</b><span>Mata pelajaran</span></div>
+</div>
+<div class="section-head"><div><h2>Mulai latihan</h2><p>Pilih mata pelajaran yang ingin dikerjakan.</p></div></div>
+<div class="subjects">
+<button class="subject-card" onclick="start('BI')"><span class="subject-icon blue">📖</span><span class="subject-name">Bahasa Indonesia</span><small>Literasi, membaca, dan pemahaman teks</small><span class="start-link">Mulai latihan →</span></button>
+<button class="subject-card" onclick="start('MTK')"><span class="subject-icon orange">🔢</span><span class="subject-name">Matematika</span><small>Numerasi, hitungan, dan pemecahan masalah</small><span class="start-link">Mulai latihan →</span></button>
+</div>
+<div class="card menu-card"><h3>Menu lainnya</h3><div class="menu-row"><button class="menu-item" onclick="showHistory()">📊 <span>Riwayat latihan</span> <b>›</b></button><button class="menu-item" onclick="showGuide()">ℹ️ <span>Petunjuk penggunaan</span> <b>›</b></button></div><p class="muted" id="version">Versi 1.0 · Data latihan tersimpan di perangkat ini.</p></div>
 </section>
+<section id="history" class="card hidden"><div class="row"><h2>Riwayat latihan</h2><button class="secondary" onclick="backHome()">Kembali</button></div><div id="historyList" class="muted">Belum ada latihan yang diselesaikan.</div></section>
+<section id="guide" class="card hidden"><div class="row"><h2>Petunjuk penggunaan</h2><button class="secondary" onclick="backHome()">Kembali</button></div><ol><li>Masukkan nama peserta pada dashboard.</li><li>Pilih Bahasa Indonesia atau Matematika.</li><li>Jawab setiap soal. Gunakan tombol Sebelumnya dan Berikutnya untuk berpindah.</li><li>Waktu pengerjaan adalah 75 menit.</li><li>Tekan Selesaikan untuk melihat nilai. Riwayat tersimpan pada perangkat yang digunakan.</li></ol><p class="muted">Soal merupakan latihan mandiri yang disusun mengikuti cakupan kompetensi, bukan naskah rahasia ujian resmi.</p></section>
 <section id="quiz" class="card hidden">
 <div class="row"><b id="subject"></b><span id="timer">75:00</span></div>
 <p id="progress" class="muted"></p><h3 id="question"></h3><div id="options"></div>
 <div class="row"><button class="secondary" onclick="prev()">Sebelumnya</button><button onclick="next()">Berikutnya</button></div>
 </section>
-<section id="result" class="card hidden"><h2>Hasil latihan</h2><h3 id="score"></h3><p id="detail"></p><button onclick="location.reload()">Kembali ke awal</button></section>
+<section id="result" class="card hidden"><div class="result-mark">✓</div><h2>Hasil latihan</h2><h3 id="score"></h3><p id="detail"></p><button onclick="backHome()">Kembali ke Dashboard</button></section>
 </main>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#f3f6fb;color:#172033}header{background:linear-gradient(120deg,#123e70,#1765a8);color:white;padding:23px 18px 38px}.top{max-width:760px;margin:auto;display:flex;justify-content:space-between;align-items:center}.eyebrow{font-size:10px;letter-spacing:1.7px;font-weight:bold;color:#bfdbfe}.eyebrow.dark{color:#2563a6}header h1{margin:7px 0 5px;font-size:22px;letter-spacing:.5px}.sub{font-size:13px;color:#dbeafe}.avatar{width:42px;height:42px;border-radius:14px;background:#ffffff25;display:grid;place-items:center;font-size:20px;font-weight:bold}main{max-width:760px;margin:-20px auto 30px;padding:0 14px}.card{background:white;border-radius:16px;padding:18px;margin:12px 0;box-shadow:0 3px 14px #102b4b0d}.welcome{padding:22px}.welcome h2{font-size:22px;margin:9px 0}.welcome p{color:#64748b;font-size:14px;line-height:1.5}.welcome label{font-size:12px;font-weight:bold}input{padding:13px;border:1px solid #d5deea;border-radius:10px;width:100%;margin:8px 0 10px;font-size:15px}.muted{color:#64748b;font-size:12px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.stat{margin:0;padding:13px 10px;display:flex;flex-direction:column;gap:4px}.stat-icon{font-size:19px}.stat b{font-size:20px;color:#164e8a}.stat span{font-size:10px;color:#64748b}.section-head{margin:23px 3px 10px}.section-head h2{font-size:18px;margin:0 0 4px}.section-head p{font-size:12px;color:#64748b;margin:0}.subjects{display:grid;grid-template-columns:1fr 1fr;gap:10px}.subject-card{background:white;color:#172033;text-align:left;border:1px solid #e3eaf3;border-radius:15px;padding:16px;display:flex;flex-direction:column;align-items:flex-start;gap:9px;box-shadow:0 3px 12px #102b4b08}.subject-icon{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-size:21px}.blue{background:#dbeafe}.orange{background:#ffedd5}.subject-name{font-weight:bold;font-size:14px}.subject-card small{font-size:11px;color:#64748b;line-height:1.4;min-height:30px}.start-link{font-size:12px;color:#1765a8;font-weight:bold;margin-top:4px}.menu-card{margin-top:14px}.menu-card h3{font-size:15px;margin:0 0 8px}.menu-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}.menu-item{display:flex;align-items:center;gap:8px;background:#f6f8fc;color:#26364b;padding:12px;border-radius:10px;font-size:12px;text-align:left}.menu-item b{margin-left:auto}.menu-card .muted{margin:13px 0 0}button{border:0;border-radius:10px;background:#164e8a;color:white;padding:12px 16px;font-size:14px;font-weight:bold;cursor:pointer}.secondary{background:#e8eef6;color:#24364b}.option{display:block;text-align:left;background:#f8fafc;color:#172033;border:1px solid #cbd5e1;width:100%;margin:8px 0;font-weight:normal}.option.selected{border:2px solid #164e8a;background:#dbeafe}.hidden{display:none}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}.row h2{font-size:18px}.result-mark{width:48px;height:48px;border-radius:50%;background:#dcfce7;color:#15803d;display:grid;place-items:center;font-size:26px;font-weight:bold}@media(max-width:380px){.subjects{grid-template-columns:1fr}.stats{gap:6px}.stat{padding:10px 7px}}
+</style>
 <script>
 const bank={
 BI:[
@@ -58,18 +70,25 @@ MTK:[
 {q:"Besar sudut siku-siku adalah ...",o:["45°","90°","120°","180°"],a:1}
 ]};
 let subject='',questions=[],answers=[],idx=0,remaining=4500,tick;
-function start(s){if(!document.getElementById('nama').value.trim()){alert('Isi nama peserta terlebih dahulu.');return}
-subject=s;questions=[...bank[s]].sort(()=>Math.random()-.5);answers=Array(questions.length).fill(-1);idx=0;
-document.getElementById('home').classList.add('hidden');document.getElementById('quiz').classList.remove('hidden');
-document.getElementById('subject').textContent=s==='BI'?'Bahasa Indonesia':'Matematika';render();
-tick=setInterval(()=>{remaining--;document.getElementById('timer').textContent=Math.floor(remaining/60)+':'+String(remaining%60).padStart(2,'0');if(remaining<=0)finish()},1000)}
-function render(){let q=questions[idx];document.getElementById('progress').textContent=`Soal ${idx+1} dari ${questions.length}`;
-document.getElementById('question').textContent=q.q;let box=document.getElementById('options');box.innerHTML='';
+const $=id=>document.getElementById(id);
+function readHistory(){try{return JSON.parse(localStorage.getItem('tkaHistory')||'[]')}catch(e){return []}}
+function saveName(){$('nama').dataset.saved=$('nama').value;localStorage.setItem('tkaName',$('nama').value)}
+function init(){ $('nama').value=localStorage.getItem('tkaName')||'';updateStats()}
+function updateStats(){const h=readHistory();$('totalTry').textContent=h.length;$('bestScore').textContent=h.length?Math.max(...h.map(x=>x.score)):0}
+function hideSections(){['home','history','guide','quiz','result'].forEach(id=>$(id).classList.add('hidden'))}
+function backHome(){hideSections();$('home').classList.remove('hidden');updateStats()}
+function showHistory(){hideSections();$('history').classList.remove('hidden');const h=readHistory();$('historyList').innerHTML=h.length?h.slice().reverse().map(x=>'<p><b>'+escapeHtml(x.name)+'</b> · '+x.subject+' · Nilai '+x.score+' · '+x.date+'</p>').join(''):'Belum ada latihan yang diselesaikan.'}
+function showGuide(){hideSections();$('guide').classList.remove('hidden')}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function start(s){if(!$('nama').value.trim()){alert('Isi nama peserta terlebih dahulu.');$('nama').focus();return}
+saveName();subject=s;questions=[...bank[s]].sort(()=>Math.random()-.5);answers=Array(questions.length).fill(-1);idx=0;remaining=4500;
+hideSections();$('quiz').classList.remove('hidden');$('subject').textContent=s==='BI'?'Bahasa Indonesia':'Matematika';$('timer').textContent='75:00';render();
+clearInterval(tick);tick=setInterval(()=>{remaining--;$('timer').textContent=Math.floor(remaining/60)+':'+String(remaining%60).padStart(2,'0');if(remaining<=0)finish()},1000)}
+function render(){let q=questions[idx];$('progress').textContent=`Soal ${idx+1} dari ${questions.length}`;$('question').textContent=q.q;let box=$('options');box.innerHTML='';
 q.o.forEach((v,i)=>{let b=document.createElement('button');b.className='option'+(answers[idx]===i?' selected':'');b.textContent=String.fromCharCode(65+i)+'. '+v;b.onclick=()=>{answers[idx]=i;render()};box.appendChild(b)})}
 function next(){if(idx<questions.length-1){idx++;render()}else if(confirm('Selesaikan latihan sekarang?'))finish()}
 function prev(){if(idx>0){idx--;render()}}
-function finish(){clearInterval(tick);let correct=answers.filter((v,i)=>v===questions[i].a).length;
-document.getElementById('quiz').classList.add('hidden');document.getElementById('result').classList.remove('hidden');
-document.getElementById('score').textContent=`${correct} dari ${questions.length} benar`;
-document.getElementById('detail').textContent=`Peserta: ${document.getElementById('nama').value} · Nilai: ${Math.round(correct/questions.length*100)} · Mapel: ${subject==='BI'?'Bahasa Indonesia':'Matematika'}`;}
+function finish(){clearInterval(tick);let correct=answers.filter((v,i)=>v===questions[i].a).length;let score=Math.round(correct/questions.length*100);let h=readHistory();h.push({name:$('nama').value,subject:subject==='BI'?'Bahasa Indonesia':'Matematika',score:score,date:new Date().toLocaleString('id-ID')});localStorage.setItem('tkaHistory',JSON.stringify(h));
+hideSections();$('result').classList.remove('hidden');$('score').textContent=`${correct} dari ${questions.length} benar`;$('detail').textContent=`Peserta: ${$('nama').value} · Nilai: ${score} · Mapel: ${subject==='BI'?'Bahasa Indonesia':'Matematika'}`}
+init();
 </script></body></html>
