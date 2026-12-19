@@ -459,6 +459,198 @@
       "a": 2,
       "source": "PDF TKA Bahasa Indonesia SD/MI 2026",
       "sourcePage": 30
+    },
+    {
+      "q": "Bacalah: SD Cahaya Nusantara menjalankan program Jumat Bersepeda. Siswa memeriksa rem dan ban, memakai helm, lalu bersepeda ke sekolah. Sepeda diparkir di samping lapangan. Urutan kegiatan yang benar adalah ...",
+      "o": [
+        "Memakai helm, memeriksa rem, lalu pulang",
+        "Memeriksa rem dan ban, memakai helm, bersepeda ke sekolah, lalu memarkir sepeda",
+        "Memarkir sepeda, memakai helm, lalu berangkat",
+        "Bersepeda, baru memeriksa rem dan ban"
+      ],
+      "a": 1,
+      "source": "Drillo.id – Soal TKA Bahasa Indonesia SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/5263d122-e655-4382-95d5-0e3df03bff63/soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Bacalah: Jumlah siswa yang mengikuti program Jumat Bersepeda meningkat dari 40 menjadi 120 siswa. Kesimpulan yang tepat adalah ...",
+      "o": [
+        "Jumlah peserta menjadi tiga kali lipat",
+        "Jumlah peserta berkurang setengah",
+        "Jumlah peserta bertambah 40 siswa",
+        "Jumlah peserta tetap"
+      ],
+      "a": 0,
+      "source": "Drillo.id – Soal TKA Bahasa Indonesia SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/5263d122-e655-4382-95d5-0e3df03bff63/soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Dalam cerita tentang Tia yang membuat kue, kue pertama gosong karena Tia ...",
+      "o": [
+        "salah memilih tepung",
+        "lupa mengawasi oven karena menonton kartun",
+        "memasak terlalu sebentar",
+        "tidak memiliki bahan"
+      ],
+      "a": 1,
+      "source": "Drillo.id – Soal TKA Bahasa Indonesia SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/5263d122-e655-4382-95d5-0e3df03bff63/soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Setelah kue pertama gosong, sikap Tia yang paling tepat digambarkan adalah ...",
+      "o": [
+        "menyerah dan membuang bahan",
+        "menyalahkan ibunya",
+        "mengakui kesalahan lalu mencoba lagi dengan lebih teliti",
+        "tidak mau membuat kue lagi"
+      ],
+      "a": 2,
+      "source": "Drillo.id – Soal TKA Bahasa Indonesia SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/5263d122-e655-4382-95d5-0e3df03bff63/soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Dalam teks metamorfosis kupu-kupu, urutan daur hidup yang benar adalah ...",
+      "o": [
+        "Telur – ulat – kepompong – kupu-kupu",
+        "Ulat – telur – kupu-kupu – kepompong",
+        "Kepompong – telur – ulat – kupu-kupu",
+        "Telur – kepompong – kupu-kupu – ulat"
+      ],
+      "a": 0,
+      "source": "Drillo.id – Soal TKA Bahasa Indonesia SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/5263d122-e655-4382-95d5-0e3df03bff63/soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Dalam puisi tentang hujan, ungkapan “langit menangis” memiliki makna ...",
+      "o": [
+        "langit sedang gelap",
+        "hujan sedang turun",
+        "petir menyambar",
+        "matahari terbit"
+      ],
+      "a": 1,
+      "source": "Drillo.id – Soal TKA Bahasa Indonesia SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/5263d122-e655-4382-95d5-0e3df03bff63/soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Larik puisi yang paling jelas menggambarkan bunyi adalah ...",
+      "o": [
+        "Sawah hijau bersinar terang",
+        "Bau tanah basah menyapa",
+        "Tik tik tik, lagunya berbunyi",
+        "Teh hangat di tangan"
+      ],
+      "a": 2,
+      "source": "Drillo.id – Soal TKA Bahasa Indonesia SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/5263d122-e655-4382-95d5-0e3df03bff63/soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Dalam cerita Topi Ajaib Kakek, amanat yang tepat adalah ...",
+      "o": [
+        "Jangan menyimpan barang lama",
+        "Jangan menilai sesuatu sebelum mengenalnya",
+        "Semua kucing harus dihindari",
+        "Jangan membantu hewan"
+      ],
+      "a": 1,
+      "source": "Drillo.id – Soal TKA Bahasa Indonesia SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/5263d122-e655-4382-95d5-0e3df03bff63/soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Dalam cerita Topi Ajaib Kakek, anak kucing ditemukan ...",
+      "o": [
+        "di bawah meja",
+        "di dalam pot besar",
+        "di gudang",
+        "di atas pohon"
+      ],
+      "a": 1,
+      "source": "Drillo.id – Soal TKA Bahasa Indonesia SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/5263d122-e655-4382-95d5-0e3df03bff63/soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Dalam cerita Topi Ajaib Kakek, perubahan sikap Dimas adalah ...",
+      "o": [
+        "dari menyukai kucing menjadi takut",
+        "dari takut pada kucing menjadi menyayanginya",
+        "dari rajin menjadi malas",
+        "dari berani menjadi pemarah"
+      ],
+      "a": 1,
+      "source": "Drillo.id – Soal TKA Bahasa Indonesia SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/5263d122-e655-4382-95d5-0e3df03bff63/soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Menurut pengumuman lomba kebersihan kelas, waktu penilaian adalah ...",
+      "o": [
+        "Senin saat upacara",
+        "setiap hari setelah sekolah",
+        "Kamis, 18 Desember 2026, pukul 08.00–11.00",
+        "Jumat malam"
+      ],
+      "a": 2,
+      "source": "Drillo.id – Soal TKA Bahasa Indonesia SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/5263d122-e655-4382-95d5-0e3df03bff63/soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Rencana yang tidak sesuai dengan aturan lomba kebersihan kelas adalah ...",
+      "o": [
+        "membuat pot dari botol bekas",
+        "membeli hiasan mahal",
+        "menempel jadwal piket",
+        "menyediakan tempat sampah terpilah"
+      ],
+      "a": 1,
+      "source": "Drillo.id – Soal TKA Bahasa Indonesia SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/5263d122-e655-4382-95d5-0e3df03bff63/soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Dalam teks tentang pentingnya minum air putih, salah satu akibat kekurangan air adalah ...",
+      "o": [
+        "lebih mudah berkonsentrasi",
+        "bibir menjadi kering dan tubuh mudah lelah",
+        "tidak pernah merasa haus",
+        "gigi menjadi lebih kuat"
+      ],
+      "a": 1,
+      "source": "Drillo.id – Soal TKA Bahasa Indonesia SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/5263d122-e655-4382-95d5-0e3df03bff63/soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Kalimat “Menurut saya, botol minum yang lucu membuat anak lebih rajin minum” termasuk ...",
+      "o": [
+        "fakta",
+        "opini",
+        "perintah",
+        "larangan"
+      ],
+      "a": 1,
+      "source": "Drillo.id – Soal TKA Bahasa Indonesia SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/5263d122-e655-4382-95d5-0e3df03bff63/soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Sinta selesai bermain bola pada siang yang panas. Tindakan yang sesuai dengan saran dalam teks adalah ...",
+      "o": [
+        "menunggu sampai pusing",
+        "meminum minuman manis sebanyak-banyaknya",
+        "minum air putih sedikit demi sedikit",
+        "tidak minum sampai malam"
+      ],
+      "a": 2,
+      "source": "Drillo.id – Soal TKA Bahasa Indonesia SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/5263d122-e655-4382-95d5-0e3df03bff63/soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Dalam cerita Hari Pertama di Sekolah Baru, Bimo menunjukkan sikap ...",
+      "o": [
+        "ramah dan suka menolong",
+        "sombong dan pemarah",
+        "malas dan ceroboh",
+        "suka mengejek teman"
+      ],
+      "a": 0,
+      "source": "Drillo.id – Soal TKA Bahasa Indonesia SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/5263d122-e655-4382-95d5-0e3df03bff63/soal-tka-bahasa-indonesia-sd-kelas-6-pdf-drillo.pdf"
     }
   ],
   "MTK": [
@@ -835,8 +1027,80 @@
       "a": 0,
       "source": "PDF TKA Matematika SD/MI 2026",
       "sourcePage": 9
+    },
+    {
+      "q": "Dalam data kapasitas pembangkit listrik, PLTA menghasilkan 7,5%, PLTG 5%, PLTU 50%, dan PLTGU 30%. Jenis pembangkit dengan daya terbesar adalah ...",
+      "o": [
+        "PLTA",
+        "PLTG",
+        "PLTU",
+        "PLTGU"
+      ],
+      "a": 2,
+      "source": "Drillo.id – Soal TKA Matematika SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/55599e75-1d74-4bf5-af08-1228c18f7762/soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Desa memiliki 1.500 kg beras. Setiap karung jenis B berisi 3 kg. Setelah 450 keluarga masing-masing menerima satu karung, berapa karung yang tersisa?",
+      "o": [
+        "500 karung",
+        "300 karung",
+        "150 karung",
+        "50 karung"
+      ],
+      "a": 3,
+      "source": "Drillo.id – Soal TKA Matematika SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/55599e75-1d74-4bf5-af08-1228c18f7762/soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Kentang dalam karung beratnya 100 kg. Setelah diolah tersisa 4 kg. Setiap 1 kg kentang menghasilkan 6 bungkus keripik dan satu kardus memuat 12 bungkus. Perhitungan yang tepat untuk menentukan jumlah kardus adalah ...",
+      "o": [
+        "(100 − 4) × 6 ÷ 12",
+        "(100 − 4) ÷ 6 × 12",
+        "(100 + 4) × 6 ÷ 12",
+        "(100 + 4) ÷ 6 × 12"
+      ],
+      "a": 0,
+      "source": "Drillo.id – Soal TKA Matematika SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/55599e75-1d74-4bf5-af08-1228c18f7762/soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Dalam wadah ada 25 benda: 12 feromagnetik dan 7 paramagnetik. Sisanya diamagnetik. Setelah ditambah beberapa benda, jumlah diamagnetik menjadi 9. Berapa benda diamagnetik yang ditambahkan?",
+      "o": [
+        "3 benda",
+        "5 benda",
+        "9 benda",
+        "15 benda"
+      ],
+      "a": 0,
+      "source": "Drillo.id – Soal TKA Matematika SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/55599e75-1d74-4bf5-af08-1228c18f7762/soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Cabang roti Jakarta menghasilkan 500, 1.000, 750, 1.200, dan 1.500 roti pada Januari–Mei. Cabang Tangerang menghasilkan 500, 500, 1.500, 2.000, dan 2.500 roti. Total produksi gabungan pada Maret adalah ...",
+      "o": [
+        "1.500 roti",
+        "2.000 roti",
+        "2.250 roti",
+        "3.200 roti"
+      ],
+      "a": 2,
+      "source": "Drillo.id – Soal TKA Matematika SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/55599e75-1d74-4bf5-af08-1228c18f7762/soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf"
+    },
+    {
+      "q": "Total produksi gabungan cabang Jakarta dan Tangerang pada April adalah 1.200 + 2.000 roti. Jumlahnya adalah ...",
+      "o": [
+        "2.800 roti",
+        "3.000 roti",
+        "3.200 roti",
+        "3.500 roti"
+      ],
+      "a": 2,
+      "source": "Drillo.id – Soal TKA Matematika SD Kelas 6",
+      "sourceUrl": "https://cdn.drillo.id/blog-file/55599e75-1d74-4bf5-af08-1228c18f7762/soal-tka-matematika-sd-kelas-6-pdf-drillo.pdf"
     }
   ],
-  "version": 3,
-  "updatedAt": "2026-12-19T16:29:47.432Z"
+  "version": 4,
+  "updatedAt": "2026-12-19"
 }
