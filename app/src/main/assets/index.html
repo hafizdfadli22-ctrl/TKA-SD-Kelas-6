@@ -54,7 +54,61 @@ main{max-width:560px;margin:0 auto;padding:0 15px 92px}
 #teacherHome,#parentHome{padding-bottom:8px}
 #teacherHome>.secondary,#parentHome>.secondary{width:100%}
 @media(min-width:600px){body{background:#eaf0f7}main{background:#f7f9fc;min-height:100vh;box-shadow:0 0 35px #17324d10}.bottom-nav{box-shadow:0 -5px 20px #102b4b0d}}
-\n</style></head><body>
+\n</style>
+<style id="tka-reference-design">
+:root{--navy:#123f79;--blue:#1769bd;--green:#07965f;--purple:#7650bf;--ink:#18314d;--muted:#718096}
+body{background:#f4f7fc;color:var(--ink);font-family:Inter,Arial,sans-serif}
+main{max-width:520px;margin:0 auto;padding:0 14px 100px}
+#home .hero-brand{min-height:300px;padding:30px 18px 27px;background:linear-gradient(180deg,#dff0ff 0%,#fff 88%);color:#173d70;border-radius:0 0 26px 26px;box-shadow:none}
+#home .brand-mark{width:104px;height:104px;border-radius:28px;background:linear-gradient(145deg,#164c96,#062e66);border:4px solid #f0c65d;color:#fff}
+#home .brand-mark span{font-size:52px;filter:drop-shadow(0 2px 2px #0005)}
+#home .brand-mark small{color:#ffd65e}
+#home .hero-brand .eyebrow{color:#3977b5}
+#home .hero-brand h1{color:#153d70;font-size:27px}
+#home .hero-brand p{color:#245b98;font-size:15px}
+#home .hero-chip{background:#e9f3ff;color:#1d568e;border-color:#d5e7fa}
+#home .role-intro{padding:21px 5px 13px}
+#home .role-intro h2{font-size:19px}
+#home .role-grid{gap:11px}
+#home .role-card{min-height:110px;border:0;border-radius:19px;color:white;padding:15px 17px;box-shadow:0 7px 16px #12365c20}
+#home .role-card.teacher{background:linear-gradient(115deg,#176ac1,#287fdb)}
+#home .role-card.student{background:linear-gradient(115deg,#078b58,#10ad70)}
+#home .role-card.parent{background:linear-gradient(115deg,#6740b4,#8d5bd0)}
+#home .role-icon{background:#ffffff22;color:#fff;font-size:34px}
+#home .role-copy b,#home .role-copy small,#home .role-copy em{color:white}
+#home .role-copy small{opacity:.93}
+#home .role-copy em{font-size:10px;opacity:.9}
+#home .role-footer{color:#657c95}
+.dash-hero{background:linear-gradient(120deg,#1455a1,#237bd0);color:#fff;margin:0 -14px 14px;padding:24px 20px;border-radius:0 0 23px 23px;display:flex;justify-content:space-between;align-items:center}
+.dash-hero h2{font-size:20px;margin:10px 0 5px}.dash-hero p{margin:0;color:#e1efff;font-size:12px}
+.dash-hero .eyebrow{color:#d4e8ff}.hero-avatar{font-size:43px;background:#ffffff25;border-radius:50%;padding:10px}
+.parent-hero{background:linear-gradient(120deg,#6540b5,#8756d0)}
+.dash-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+.dash-stat{background:#fff;border-radius:16px;padding:14px 6px;text-align:center;box-shadow:0 4px 15px #193c6010;border:1px solid #edf1f6}
+.dash-stat b{display:block;color:#1765ad;font-size:23px}.dash-stat small{font-size:10px;color:#65758a}
+.panel-card{background:#fff;border:1px solid #e8eef5;border-radius:17px;padding:16px;margin:12px 0;box-shadow:0 4px 14px #183b5c0c}
+.panel-card h3{font-size:15px;margin:0 0 14px}
+.panel-card p{font-size:12px;color:#4e6178;display:flex;justify-content:space-between;gap:8px}
+.meter{height:7px;background:#e9eef4;border-radius:10px;overflow:hidden}.meter i{display:block;height:100%;background:linear-gradient(90deg,#1a9a67,#087f54);border-radius:10px}
+.dash-actions{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.dash-actions button{background:#f3f7fc;color:#23415f;border:1px solid #e6edf5;min-height:76px;line-height:1.7;font-size:12px}
+#studentHome .welcome{background:linear-gradient(115deg,#07895e,#16a875);color:#fff;border:0;border-radius:20px;padding:21px}
+#studentHome .welcome h2{font-size:21px}#studentHome .welcome p,#studentHome .welcome label,#studentHome .welcome .muted{color:#e7fff5}
+#studentHome .welcome input{background:#fff;color:#19324d;border:0}
+#studentHome .subject-card{border-radius:18px;border:1px solid #e7edf4;box-shadow:0 4px 14px #183b5c0c}
+#quiz{border-radius:22px;min-height:460px;padding:20px}
+#quiz #question{font-size:18px;line-height:1.5;margin:25px 0}
+#quiz .option{border-radius:14px;padding:15px;background:#fff;border-color:#e2e8f0}
+#quiz .option.selected{background:#e4f6ec;border:1px solid #79c69a;color:#17663e}
+#result{text-align:center;border-radius:22px;padding:28px 20px}
+#result .result-mark{margin:8px auto 16px;width:65px;height:65px;font-size:34px}
+.bottom-nav{position:fixed;z-index:50;left:50%;bottom:0;transform:translateX(-50%);width:min(100%,520px);height:68px;background:#fff;border-top:1px solid #e8edf4;display:flex;justify-content:space-around;align-items:center;padding:5px 4px calc(5px + env(safe-area-inset-bottom));box-shadow:0 -5px 18px #183b5c12}
+.bottom-nav button{flex:1;min-width:0;background:transparent;color:#66778d;padding:5px 1px;font-size:10px;font-weight:600;display:flex;flex-direction:column;align-items:center;gap:4px}
+.bottom-nav button span{font-size:21px;color:#1765ad}
+#teacherHome,#parentHome,#studentHome{padding-bottom:8px}
+.demo-note{font-size:10px;color:#9a6b22;text-align:center}
+@media(min-width:600px){body{background:#eaf0f7}main{background:#f8faff;min-height:100vh;box-shadow:0 0 35px #17324d10}}
+</style>
+</head><body>
 <header><div class="top"><div><div class="eyebrow">PLATFORM LATIHAN DIGITAL</div><h1>TKA SD KELAS 6</h1><div class="sub">Tes Kemampuan Akademik SD/MI</div></div><div class="avatar">6</div></div></header>
 <main>
 <section id="home" class="role-home">
@@ -110,92 +164,4 @@ main{max-width:560px;margin:0 auto;padding:0 15px 92px}
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#f3f6fb;color:#172033}header{background:linear-gradient(120deg,#123e70,#1765a8);color:white;padding:23px 18px 38px}.top{max-width:760px;margin:auto;display:flex;justify-content:space-between;align-items:center}.eyebrow{font-size:10px;letter-spacing:1.7px;font-weight:bold;color:#bfdbfe}.eyebrow.dark{color:#2563a6}header h1{margin:7px 0 5px;font-size:22px;letter-spacing:.5px}.sub{font-size:13px;color:#dbeafe}.avatar{width:42px;height:42px;border-radius:14px;background:#ffffff25;display:grid;place-items:center;font-size:20px;font-weight:bold}main{max-width:760px;margin:-20px auto 30px;padding:0 14px}.card{background:white;border-radius:16px;padding:18px;margin:12px 0;box-shadow:0 3px 14px #102b4b0d}.welcome{padding:22px}.welcome h2{font-size:22px;margin:9px 0}.welcome p{color:#64748b;font-size:14px;line-height:1.5}.welcome label{font-size:12px;font-weight:bold}input{padding:13px;border:1px solid #d5deea;border-radius:10px;width:100%;margin:8px 0 10px;font-size:15px}.muted{color:#64748b;font-size:12px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.stat{margin:0;padding:13px 10px;display:flex;flex-direction:column;gap:4px}.stat-icon{font-size:19px}.stat b{font-size:20px;color:#164e8a}.stat span{font-size:10px;color:#64748b}.section-head{margin:23px 3px 10px}.section-head h2{font-size:18px;margin:0 0 4px}.section-head p{font-size:12px;color:#64748b;margin:0}.subjects{display:grid;grid-template-columns:1fr 1fr;gap:10px}.subject-card{background:white;color:#172033;text-align:left;border:1px solid #e3eaf3;border-radius:15px;padding:16px;display:flex;flex-direction:column;align-items:flex-start;gap:9px;box-shadow:0 3px 12px #102b4b08}.subject-icon{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-size:21px}.blue{background:#dbeafe}.orange{background:#ffedd5}.subject-name{font-weight:bold;font-size:14px}.subject-card small{font-size:11px;color:#64748b;line-height:1.4;min-height:30px}.start-link{font-size:12px;color:#1765a8;font-weight:bold;margin-top:4px}.menu-card{margin-top:14px}.menu-card h3{font-size:15px;margin:0 0 8px}.menu-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}.menu-item{display:flex;align-items:center;gap:8px;background:#f6f8fc;color:#26364b;padding:12px;border-radius:10px;font-size:12px;text-align:left}.menu-item b{margin-left:auto}.menu-card .muted{margin:13px 0 0}button{border:0;border-radius:10px;background:#164e8a;color:white;padding:12px 16px;font-size:14px;font-weight:bold;cursor:pointer}.secondary{background:#e8eef6;color:#24364b}.option{display:block;text-align:left;background:#f8fafc;color:#172033;border:1px solid #cbd5e1;width:100%;margin:8px 0;font-weight:normal}.option.selected{border:2px solid #164e8a;background:#dbeafe}.hidden{display:none}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}.row h2{font-size:18px}.result-mark{width:48px;height:48px;border-radius:50%;background:#dcfce7;color:#15803d;display:grid;place-items:center;font-size:26px;font-weight:bold}@media(max-width:380px){.subjects{grid-template-columns:1fr}.stats{gap:6px}.stat{padding:10px 7px}}
 </style>
-<script>
-const SUPABASE_URL='https://cflewfbktabazxcpeuha.supabase.co';
-const SUPABASE_KEY='sb_publishable_hJFq9l--bB9k6CuX2GJ2Ug_mYKeNmKC';
-async function sendResultToCloud(record){
- const r=await fetch(SUPABASE_URL+'/rest/v1/tka_results',{method:'POST',headers:{'apikey':SUPABASE_KEY,'Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify(record)});
- if(!r.ok)throw new Error('HTTP '+r.status+' '+(await r.text()).slice(0,160));
-}
-
-const bank={
-BI:[
-{q:"Gagasan utama sebuah paragraf biasanya berisi ...",o:["inti pembahasan paragraf","contoh tambahan","kalimat penutup saja","judul buku"],a:0},
-{q:"Kata baku yang tepat adalah ...",o:["apotik","aktivitas","ijin","resiko"],a:1},
-{q:"Kalimat yang menggunakan tanda baca tepat adalah ...",o:["Ibu membeli beras, gula, dan minyak.","Ibu membeli beras gula dan minyak","Ibu membeli, beras gula dan minyak.","Ibu membeli beras gula, dan minyak"],a:0},
-{q:"Sinonim kata 'cermat' adalah ...",o:["teliti","malas","cepat","ragu"],a:0},
-{q:"Tujuan teks prosedur adalah ...",o:["menceritakan tokoh","menjelaskan langkah melakukan sesuatu","menggambarkan tempat","menghibur pembaca"],a:1},
-{q:"Kalimat utama pada paragraf deduktif umumnya terletak di ...",o:["awal paragraf","tengah paragraf","akhir paragraf","luar paragraf"],a:0},
-{q:"Antonim kata 'hemat' adalah ...",o:["irit","boros","cermat","sederhana"],a:1},
-{q:"Informasi yang sesuai isi bacaan disebut ...",o:["fakta tekstual","khayalan","opini pribadi","sindiran"],a:0},
-{q:"Penulisan kata depan yang benar adalah ...",o:["dirumah","di sekolah","keatas","disamping"],a:1},
-{q:"Ringkasan yang baik harus ...",o:["lebih panjang dari teks","memuat inti informasi","mengubah semua fakta","menambah cerita baru"],a:1}
-],
-MTK:[
-{q:"Hasil dari 3/4 + 1/2 adalah ...",o:["1 1/4","1","3/8","2"],a:0},
-{q:"FPB dari 24 dan 36 adalah ...",o:["6","8","12","18"],a:2},
-{q:"KPK dari 6 dan 8 adalah ...",o:["12","18","24","48"],a:2},
-{q:"Luas persegi panjang dengan panjang 12 cm dan lebar 7 cm adalah ...",o:["19 cm²","38 cm²","84 cm²","96 cm²"],a:2},
-{q:"Volume kubus dengan rusuk 5 cm adalah ...",o:["25 cm³","75 cm³","100 cm³","125 cm³"],a:3},
-{q:"25% dari 240 adalah ...",o:["40","50","60","80"],a:2},
-{q:"Rata-rata dari 6, 8, dan 10 adalah ...",o:["7","8","9","10"],a:1},
-{q:"2,5 kilometer sama dengan ... meter.",o:["25","250","2.500","25.000"],a:2},
-{q:"Keliling persegi dengan sisi 9 cm adalah ...",o:["18 cm","27 cm","36 cm","81 cm"],a:2},
-{q:"Besar sudut siku-siku adalah ...",o:["45°","90°","120°","180°"],a:1}
-]};
-let subject='',questions=[],answers=[],idx=0,remaining=4500,tick;
-const $=id=>document.getElementById(id);
-function readHistory(){try{return JSON.parse(localStorage.getItem('tkaHistory')||'[]')}catch(e){return []}}
-function saveName(){$('nama').dataset.saved=$('nama').value;localStorage.setItem('tkaName',$('nama').value)}
-function init(){ $('nama').value=localStorage.getItem('tkaName')||'';updateStats();$('home').classList.remove('hidden')}
-function updateStats(){const h=readHistory();$('totalTry').textContent=h.length;$('bestScore').textContent=h.length?Math.max(...h.map(x=>x.score)):0}
-function hideSections(){['home','roleInfo','studentHome','teacherHome','parentHome','history','guide','quiz','result'].forEach(id=>$(id).classList.add('hidden'))}
-function openRole(role){
- hideSections();
- if(role==='murid'){$('studentHome').classList.remove('hidden');updateStats();return}
- if(role==='guru'){$('teacherHome').classList.remove('hidden');return}
- $('parentHome').classList.remove('hidden');
-}
-function teacherTab(tab){
- const d=$('teacherDetail');
- const data={dashboard:'<h3>Ringkasan Dashboard</h3><p>Total murid: 32 · Ujian selesai: 64</p>',murid:'<h3>Data Murid</h3><p>Dika Pratama · Kelas 6A</p><p>Nadia Putri · Kelas 6B</p><p>Budi Santoso · Kelas 6A</p>',ujian:'<h3>Daftar Ujian</h3><p>Bahasa Indonesia · 25 soal</p><p>Matematika · 25 soal</p>',laporan:'<h3>Laporan Nilai</h3><p>Rata-rata Kelas 6A: 88,3</p><p>Rata-rata Kelas 6B: 86,1</p>'};
- d.innerHTML=data[tab]||'';
-}
-
-function studentNav(tab){
- if(tab==='riwayat'){showHistory();return}
- if(tab==='ujian'){backHome();document.querySelector('.section-head')?.scrollIntoView({behavior:'smooth'});return}
- if(tab==='profil'){alert('Profil peserta: '+($('nama').value||'Belum diisi'));return}
- backHome();
-}
-\nfunction backToRoles(){hideSections();$('home').classList.remove('hidden')}
-function backHome(){hideSections();$('studentHome').classList.remove('hidden');updateStats()}
-function showHistory(){hideSections();$('history').classList.remove('hidden');const h=readHistory();$('historyList').innerHTML=h.length?h.slice().reverse().map(x=>'<p><b>'+escapeHtml(x.name)+'</b> · '+x.subject+' · Nilai '+x.score+' · '+x.date+'</p>').join(''):'Belum ada latihan yang diselesaikan.'}
-function showGuide(){hideSections();$('guide').classList.remove('hidden')}
-function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-async function start(s){if(!$('nama').value.trim()){alert('Isi nama peserta terlebih dahulu.');$('nama').focus();return}
-saveName();const btns=document.querySelectorAll('.subject-card');btns.forEach(b=>b.disabled=true);
-try{
-const url='https://raw.githubusercontent.com/hafizdfadli22-ctrl/TKA-SD-Kelas-6/main/app/src/main/assets/questions.json?v='+Date.now();
-const response=await fetch(url,{cache:'no-store'});
-if(!response.ok)throw new Error('Server soal tidak merespons ('+response.status+').');
-const onlineBank=await response.json();
-if(!onlineBank[s]||!Array.isArray(onlineBank[s])||onlineBank[s].length<(s==='BI'?30:25))throw new Error('Bank soal online belum lengkap.');
-subject=s;questions=[...onlineBank[s]].sort(()=>Math.random()-.5).slice(0,s==='BI'?30:25);
-answers=Array(questions.length).fill(-1);idx=0;remaining=4500;
-hideSections();$('quiz').classList.remove('hidden');$('subject').textContent=s==='BI'?'Bahasa Indonesia':'Matematika';$('timer').textContent='75:00';render();
-clearInterval(tick);tick=setInterval(()=>{remaining--;$('timer').textContent=Math.floor(remaining/60)+':'+String(remaining%60).padStart(2,'0');if(remaining<=0)finish()},1000);
-}catch(e){alert('Gagal mengambil soal online. Periksa koneksi internet lalu coba lagi.\\n'+e.message)}
-finally{btns.forEach(b=>b.disabled=false)}
-}
-function render(){let q=questions[idx];$('progress').textContent=`Soal ${idx+1} dari ${questions.length}`;$('question').textContent=q.q;let box=$('options');box.innerHTML='';
-q.o.forEach((v,i)=>{let b=document.createElement('button');b.className='option'+(answers[idx]===i?' selected':'');b.textContent=String.fromCharCode(65+i)+'. '+v;b.onclick=()=>{answers[idx]=i;render()};box.appendChild(b)})}
-function next(){if(idx<questions.length-1){idx++;render()}else if(confirm('Selesaikan latihan sekarang?'))finish()}
-function prev(){if(idx>0){idx--;render()}}
-async function finish(){clearInterval(tick);let correct=answers.filter((v,i)=>v===questions[i].a).length;let score=Math.round(correct/questions.length*100);let h=readHistory();const record={student_name:$('nama').value.trim(),subject:subject==='BI'?'Bahasa Indonesia':'Matematika',score:score,correct_answers:correct,total_questions:questions.length};h.push({name:$('nama').value,subject:record.subject,score:score,date:new Date().toLocaleString('id-ID')});localStorage.setItem('tkaHistory',JSON.stringify(h));
-hideSections();$('result').classList.remove('hidden');$('score').textContent=`${correct} dari ${questions.length} benar`;$('detail').textContent=`Peserta: ${$('nama').value} · Nilai: ${score} · Mapel: ${record.subject}`;
-const sync=document.createElement('p');sync.className='muted';sync.textContent='Mengirim hasil ke pemantauan online...';$('detail').after(sync);
-try{await sendResultToCloud(record);sync.textContent='✓ Hasil berhasil tersimpan online dan dapat dipantau guru/orang tua.';sync.style.color='#15803d';}
-catch(e){sync.textContent='! Hasil tersimpan di perangkat, tetapi gagal dikirim online. Periksa koneksi dan konfigurasi Supabase. '+e.message;sync.style.color='#b45309';}}
-init();
-</script></body></html>
+<script src="app.js"></script></body></html>
