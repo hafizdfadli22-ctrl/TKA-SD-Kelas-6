@@ -27,8 +27,26 @@ jobs:
           gradle-version: '8.9'
       - name: Build debug APK
         run: gradle assembleDebug
-      - name: Upload APK
+      - name: Verify APK signature and identity
+        shell: bash
+        run: |
+          set -euo pipefail
+          APK="app/build/outputs/apk/debug/app-debug.apk"
+          APKSIGNER="$(find "$ANDROID_HOME/build-tools" -type f -name apksigner | sort -V | tail -n 1)"
+          AAPT="$(find "$ANDROID_HOME/build-tools" -type f -name aapt | sort -V | tail -n 1)"
+          test -n "$APKSIGNER"
+          test -n "$AAPT"
+          "$APKSIGNER" verify --verbose --print-certs "$APK" | tee signature-report.txt
+          grep -F "Verified using v1 scheme (JAR signing): true" signature-report.txt
+          grep -F "Verified using v2 scheme (APK Signature Scheme v2): true" signature-report.txt
+          "$AAPT" dump badging "$APK" | tee apk-identity.txt
+          grep -F "package: name='id.rohmat.tkasd' versionCode='2' versionName='1.0.1'" apk-identity.txt
+          grep -F "targetSdkVersion:'32'" apk-identity.txt
+      - name: Upload APK and verification reports
         uses: actions/upload-artifact@v4
         with:
-          name: TKA-SD-Kelas-6-debug
-          path: app/build/outputs/apk/debug/app-debug.apk
+          name: TKA-SD-Kelas-6-v2
+          path: |
+            app/build/outputs/apk/debug/app-debug.apk
+            signature-report.txt
+            apk-identity.txt
