@@ -56,7 +56,8 @@ function studentNav(tab){
  if(tab==='profil'){alert('Profil peserta: '+($('nama').value||'Belum diisi'));return}
  backHome();
 }
-\nfunction backToRoles(){hideSections();$('home').classList.remove('hidden')}
+
+function backToRoles(){hideSections();$('home').classList.remove('hidden')}
 function backHome(){hideSections();$('studentHome').classList.remove('hidden');updateStats()}
 function showHistory(){hideSections();$('history').classList.remove('hidden');const h=readHistory();$('historyList').innerHTML=h.length?h.slice().reverse().map(x=>'<p><b>'+escapeHtml(x.name)+'</b> · '+x.subject+' · Nilai '+x.score+' · '+x.date+'</p>').join(''):'Belum ada latihan yang diselesaikan.'}
 function showGuide(){hideSections();$('guide').classList.remove('hidden')}
