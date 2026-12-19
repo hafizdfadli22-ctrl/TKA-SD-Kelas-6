@@ -399,6 +399,66 @@
         "Jangan lupa, ya!"
       ],
       "a": 1
+    },
+    {
+      "q": "Buku harian: Ayah akan mengajakku melihat hujan meteor. Mengapa hujan meteor tidak berbahaya?",
+      "o": [
+        "Meteor dapat berpindah.",
+        "Hanya muncul saat langit cerah.",
+        "Hanya muncul saat hujan.",
+        "Meteor akan habis terbakar di langit."
+      ],
+      "a": 3,
+      "source": "PDF TKA Bahasa Indonesia SD/MI 2026",
+      "sourcePage": 11
+    },
+    {
+      "q": "Berdasarkan cerita tentang rencana berlibur ke pantai yang batal karena hujan, sikap yang paling tepat adalah ...",
+      "o": [
+        "Berlapang dada dan menyusun rencana menyenangkan lain di rumah.",
+        "Bersedih sambil berharap hujan segera reda.",
+        "Berdiam diri di rumah tanpa aktivitas.",
+        "Melanjutkan tidur sampai hujan reda."
+      ],
+      "a": 0,
+      "source": "PDF TKA Bahasa Indonesia SD/MI 2026",
+      "sourcePage": 22
+    },
+    {
+      "q": "Apa fokus utama teks yang menjelaskan transportasi ramah lingkungan, ruang terbuka hijau, fasilitas publik, energi surya, dan pengelolaan sampah?",
+      "o": [
+        "Manfaat kendaraan listrik saja.",
+        "Pentingnya kota berkelanjutan untuk masa depan.",
+        "Fasilitas publik yang tersedia di kota.",
+        "Cara pengolahan sampah saja."
+      ],
+      "a": 1,
+      "source": "PDF TKA Bahasa Indonesia SD/MI 2026",
+      "sourcePage": 23
+    },
+    {
+      "q": "Dalam cerita Arul, apa maksud peribahasa “Bersakit-sakit dahulu, bersenang-senang kemudian”?",
+      "o": [
+        "Arul harus lebih giat dan semangat belajar agar berhasil.",
+        "Arul harus belajar bersama agar mendapat nilai sama.",
+        "Arul tidak boleh merasa sombong.",
+        "Arul harus mau berusaha jika ingin nilai ujiannya bagus."
+      ],
+      "a": 3,
+      "source": "PDF TKA Bahasa Indonesia SD/MI 2026",
+      "sourcePage": 29
+    },
+    {
+      "q": "Bagaimana perubahan sikap Arul setelah menyadari nilainya jelek?",
+      "o": [
+        "Arul belajar lebih giat sendiri di rumah.",
+        "Arul berjanji belajar lebih giat kepada teman-temannya.",
+        "Arul akhirnya mau belajar bersama teman-temannya.",
+        "Arul merasa ujian berikutnya akan lebih mudah."
+      ],
+      "a": 2,
+      "source": "PDF TKA Bahasa Indonesia SD/MI 2026",
+      "sourcePage": 30
     }
   ],
   "MTK": [
@@ -751,8 +811,32 @@
         "180 km"
       ],
       "a": 2
+    },
+    {
+      "q": "Sebuah pabrik membuat keripik kentang. Dari satu karung berisi 100 kg kentang, tersisa 4 kg. Setiap 1 kg kentang menghasilkan 6 bungkus keripik dan setiap kardus memuat 12 bungkus. Perhitungan yang tepat untuk menentukan banyak kardus adalah ...",
+      "o": [
+        "(100 − 4) × 6 ÷ 12",
+        "(200 − 4) ÷ 6 × 12",
+        "(100 + 4) × 6 ÷ 12",
+        "(100 + 4) ÷ 6 × 12"
+      ],
+      "a": 0,
+      "source": "PDF TKA Matematika SD/MI 2026",
+      "sourcePage": 6
+    },
+    {
+      "q": "Di dalam wadah terdapat 25 benda. Sebanyak 12 benda termasuk feromagnetik dan 7 benda termasuk paramagnetik. Sisanya diamagnetik. Setelah ditambah beberapa benda, jumlah benda diamagnetik menjadi 9. Berapa benda diamagnetik yang baru ditambahkan?",
+      "o": [
+        "3 benda",
+        "5 benda",
+        "8 benda",
+        "15 benda"
+      ],
+      "a": 0,
+      "source": "PDF TKA Matematika SD/MI 2026",
+      "sourcePage": 9
     }
   ],
-  "version": 2,
-  "updatedAt": "2026-12-19T14:58:56.350Z"
+  "version": 3,
+  "updatedAt": "2026-12-19T16:29:47.432Z"
 }
