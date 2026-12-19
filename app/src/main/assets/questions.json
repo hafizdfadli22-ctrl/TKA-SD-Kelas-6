@@ -1,0 +1,558 @@
+{
+  "BI": [
+    {
+      "q": "Bacalah teks: Perpustakaan sekolah kini menyediakan pojok baca di setiap kelas. Siswa dapat meminjam buku selama satu minggu. Gagasan utama teks tersebut adalah ...",
+      "o": [
+        "program pojok baca di sekolah",
+        "jadwal pulang siswa",
+        "aturan memakai seragam",
+        "kegiatan olahraga"
+      ],
+      "a": 0
+    },
+    {
+      "q": "Makna kata 'lestari' pada kalimat 'Kita harus menjaga hutan agar tetap lestari' adalah ...",
+      "o": [
+        "rusak",
+        "terpelihara",
+        "gersang",
+        "terbakar"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Kalimat efektif adalah ...",
+      "o": [
+        "Para siswa-siswa sedang belajar.",
+        "Demi untuk kesehatan, kita berolahraga.",
+        "Siswa kelas enam mengikuti ujian.",
+        "Ia naik ke atas tangga."
+      ],
+      "a": 2
+    },
+    {
+      "q": "Bacalah: Hujan deras turun sejak sore. Selokan tersumbat sampah sehingga air meluap ke jalan. Penyebab genangan pada teks adalah ...",
+      "o": [
+        "hujan berhenti",
+        "selokan tersumbat sampah",
+        "jalan terlalu lebar",
+        "air menguap"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Penulisan kata depan yang tepat terdapat pada kalimat ...",
+      "o": [
+        "Buku itu disimpan di lemari.",
+        "Adik bermain dirumah.",
+        "Ayah pergi kesawah.",
+        "Kucing bersembunyi dibawah meja."
+      ],
+      "a": 0
+    },
+    {
+      "q": "Tujuan utama teks persuasi adalah ...",
+      "o": [
+        "mengajak pembaca melakukan sesuatu",
+        "mengurutkan kejadian",
+        "menggambarkan tokoh",
+        "menjelaskan langkah percobaan"
+      ],
+      "a": 0
+    },
+    {
+      "q": "Bacalah: Rani selalu menyisihkan uang sakunya. Setelah beberapa bulan, ia dapat membeli kamus sendiri. Sifat Rani adalah ...",
+      "o": [
+        "boros",
+        "hemat",
+        "pemarah",
+        "ceroboh"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Antonim kata 'optimis' adalah ...",
+      "o": [
+        "yakin",
+        "percaya",
+        "pesimis",
+        "semangat"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Kalimat langsung yang penulisannya tepat adalah ...",
+      "o": [
+        "Ibu berkata bahwa aku harus belajar.",
+        "Ibu berkata, “Jangan lupa belajar!”",
+        "Ibu berkata jangan lupa belajar.",
+        "“Ibu berkata, jangan lupa belajar.”"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Informasi tersurat adalah informasi yang ...",
+      "o": [
+        "harus ditebak pembaca",
+        "tertulis secara langsung dalam teks",
+        "berasal dari khayalan",
+        "tidak berkaitan dengan bacaan"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Bacalah: Lebah membantu penyerbukan bunga ketika mengambil nektar. Simpulan yang tepat adalah ...",
+      "o": [
+        "Lebah merusak semua bunga",
+        "Lebah berperan dalam perkembangbiakan tumbuhan",
+        "Bunga tidak membutuhkan serangga",
+        "Nektar berasal dari lebah"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Kata hubung yang tepat: Dita tetap berangkat sekolah ... hujan turun.",
+      "o": [
+        "karena",
+        "meskipun",
+        "sehingga",
+        "agar"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Kalimat yang berisi opini adalah ...",
+      "o": [
+        "Air membeku pada suhu 0°C",
+        "Indonesia memiliki banyak pulau",
+        "Menurut saya, taman itu paling indah",
+        "Matahari terbit dari timur"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Bentuk baku dari kata 'analisa' adalah ...",
+      "o": [
+        "analisis",
+        "analisa",
+        "menganalisa",
+        "analistik"
+      ],
+      "a": 0
+    },
+    {
+      "q": "Bacalah: Sampah organik dapat diolah menjadi kompos. Kompos bermanfaat menyuburkan tanah. Hubungan kedua kalimat adalah ...",
+      "o": [
+        "pertentangan",
+        "sebab-akibat/penjelasan manfaat",
+        "perbandingan tokoh",
+        "urutan waktu"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Ide pokok paragraf paling tepat dinyatakan dalam ...",
+      "o": [
+        "kalimat yang memuat inti pembahasan",
+        "kalimat terpanjang",
+        "contoh paling akhir",
+        "judul saja"
+      ],
+      "a": 0
+    },
+    {
+      "q": "Kalimat ajakan yang tepat adalah ...",
+      "o": [
+        "Sampah itu berada di halaman.",
+        "Marilah kita menjaga kebersihan kelas.",
+        "Kelas kami memiliki jendela.",
+        "Kemarin hujan turun."
+      ],
+      "a": 1
+    },
+    {
+      "q": "Bacalah: Edo membaca petunjuk sebelum merakit mainan. Ia mengikuti langkah satu per satu. Mengapa Edo membaca petunjuk?",
+      "o": [
+        "agar cepat selesai tanpa aturan",
+        "agar merakit dengan benar",
+        "agar mainan rusak",
+        "agar tidak perlu mencoba"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Kata 'mereka' dalam kalimat 'Mereka menanam pohon di halaman' merupakan ...",
+      "o": [
+        "kata kerja",
+        "kata ganti orang",
+        "kata sifat",
+        "kata depan"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Urutan tepat membuat teh: (1) Tuang air panas. (2) Masukkan teh ke cangkir. (3) Tambahkan gula. (4) Aduk hingga rata.",
+      "o": [
+        "2-1-3-4",
+        "1-2-4-3",
+        "3-2-1-4",
+        "4-3-2-1"
+      ],
+      "a": 0
+    },
+    {
+      "q": "Bacalah: Pantai itu bersih, pasirnya putih, dan ombaknya tenang. Kalimat tersebut termasuk ...",
+      "o": [
+        "deskripsi",
+        "prosedur",
+        "argumentasi",
+        "dialog"
+      ],
+      "a": 0
+    },
+    {
+      "q": "Persamaan kata 'kendala' adalah ...",
+      "o": [
+        "bantuan",
+        "hambatan",
+        "keuntungan",
+        "kesempatan"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Penulisan judul yang tepat adalah ...",
+      "o": [
+        "cara menjaga kesehatan tubuh",
+        "Cara Menjaga Kesehatan Tubuh",
+        "CARA menjaga kesehatan tubuh",
+        "Cara menjaga Kesehatan tubuh"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Bacalah: Walau kalah dalam lomba, Siska tetap memberi selamat kepada pemenang. Amanatnya adalah ...",
+      "o": [
+        "harus selalu menang",
+        "menerima hasil dan menghargai orang lain",
+        "menghindari perlombaan",
+        "menyalahkan juri"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Kalimat yang menggunakan majas personifikasi adalah ...",
+      "o": [
+        "Angin berbisik di antara pepohonan.",
+        "Buku itu setebal lima sentimeter.",
+        "Adik berlari sangat cepat.",
+        "Rumah itu berwarna putih."
+      ],
+      "a": 0
+    },
+    {
+      "q": "Apa fungsi daftar pustaka dalam sebuah tulisan?",
+      "o": [
+        "menampilkan gambar",
+        "mencantumkan sumber rujukan",
+        "menjelaskan tokoh",
+        "mengakhiri cerita"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Bacalah: Warga bergotong royong membersihkan sungai. Kegiatan itu membuat aliran air lancar. Nilai yang tampak adalah ...",
+      "o": [
+        "individualisme",
+        "kerja sama",
+        "persaingan",
+        "ketidakpedulian"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Kalimat saran yang tepat untuk teman yang kesulitan belajar adalah ...",
+      "o": [
+        "Kamu memang tidak bisa.",
+        "Sebaiknya kamu bertanya kepada guru.",
+        "Berhenti saja belajar.",
+        "Jangan pernah mencoba."
+      ],
+      "a": 1
+    },
+    {
+      "q": "Dalam teks laporan hasil pengamatan, informasi sebaiknya berdasarkan ...",
+      "o": [
+        "fakta hasil pengamatan",
+        "cerita khayalan",
+        "perasaan penulis saja",
+        "rumor"
+      ],
+      "a": 0
+    },
+    {
+      "q": "Bacalah: Pukul 06.30, bus sekolah tiba. Para siswa naik dengan tertib. Informasi waktu pada teks adalah ...",
+      "o": [
+        "bus tiba pukul 06.30",
+        "siswa pulang pukul 06.30",
+        "bus berangkat malam",
+        "siswa tiba siang"
+      ],
+      "a": 0
+    }
+  ],
+  "MTK": [
+    {
+      "q": "Ibu memiliki 2,5 kg tepung. Digunakan 750 gram. Sisa tepung adalah ...",
+      "o": [
+        "1.250 gram",
+        "1.500 gram",
+        "1.750 gram",
+        "2.000 gram"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Perbandingan jumlah siswa laki-laki dan perempuan 3:5. Jika jumlah seluruhnya 32, siswa perempuan ada ...",
+      "o": [
+        "12",
+        "15",
+        "20",
+        "24"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Sebuah toko memberi diskon 20% dari harga Rp150.000. Harga setelah diskon adalah ...",
+      "o": [
+        "Rp100.000",
+        "Rp110.000",
+        "Rp120.000",
+        "Rp130.000"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Data nilai: 6, 7, 8, 8, 9, 10. Median data tersebut adalah ...",
+      "o": [
+        "7",
+        "7,5",
+        "8",
+        "8,5"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Sebuah taman berbentuk persegi dengan sisi 14 m. Kelilingnya ...",
+      "o": [
+        "28 m",
+        "42 m",
+        "56 m",
+        "196 m"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Jarak pada peta 4 cm mewakili 8 km. Jika jarak peta 7 cm, jarak sebenarnya ...",
+      "o": [
+        "10 km",
+        "12 km",
+        "14 km",
+        "16 km"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Hasil 3/5 × 25 adalah ...",
+      "o": [
+        "10",
+        "12",
+        "15",
+        "20"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Sebuah bak berisi 120 liter air. Digunakan 35 liter lalu ditambah 18 liter. Air sekarang ...",
+      "o": [
+        "93 liter",
+        "103 liter",
+        "113 liter",
+        "173 liter"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Pola bilangan 4, 9, 14, 19, ... Bilangan berikutnya adalah ...",
+      "o": [
+        "22",
+        "23",
+        "24",
+        "25"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Luas segitiga dengan alas 16 cm dan tinggi 9 cm adalah ...",
+      "o": [
+        "36 cm²",
+        "64 cm²",
+        "72 cm²",
+        "144 cm²"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Suhu mula-mula 3°C. Suhu turun 8°C. Suhu sekarang ...",
+      "o": [
+        "-11°C",
+        "-5°C",
+        "5°C",
+        "11°C"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Rata-rata 4 bilangan adalah 12. Jumlah keempat bilangan itu ...",
+      "o": [
+        "16",
+        "24",
+        "36",
+        "48"
+      ],
+      "a": 3
+    },
+    {
+      "q": "Sebuah kendaraan menempuh 180 km dalam 3 jam. Kecepatan rata-ratanya ...",
+      "o": [
+        "45 km/jam",
+        "50 km/jam",
+        "60 km/jam",
+        "90 km/jam"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Volume balok berukuran 8 cm × 5 cm × 4 cm adalah ...",
+      "o": [
+        "17 cm³",
+        "40 cm³",
+        "160 cm³",
+        "320 cm³"
+      ],
+      "a": 2
+    },
+    {
+      "q": "KPK dari 12 dan 18 adalah ...",
+      "o": [
+        "6",
+        "24",
+        "36",
+        "72"
+      ],
+      "a": 2
+    },
+    {
+      "q": "FPB dari 42 dan 56 adalah ...",
+      "o": [
+        "7",
+        "14",
+        "21",
+        "28"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Hasil 2 1/4 + 1 1/2 adalah ...",
+      "o": [
+        "3 1/4",
+        "3 1/2",
+        "3 3/4",
+        "4"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Sebuah kegiatan dimulai pukul 08.35 dan berlangsung 1 jam 45 menit. Kegiatan selesai pukul ...",
+      "o": [
+        "09.50",
+        "10.10",
+        "10.20",
+        "10.30"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Luas persegi panjang 96 cm². Jika panjangnya 12 cm, lebarnya ...",
+      "o": [
+        "6 cm",
+        "8 cm",
+        "10 cm",
+        "12 cm"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Diagram menunjukkan 15 dari 60 siswa memilih sepak bola. Persentasenya ...",
+      "o": [
+        "15%",
+        "20%",
+        "25%",
+        "30%"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Bentuk desimal dari 7/20 adalah ...",
+      "o": [
+        "0,25",
+        "0,3",
+        "0,35",
+        "0,7"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Sebuah kubus memiliki panjang rusuk 6 cm. Jumlah panjang seluruh rusuknya ...",
+      "o": [
+        "24 cm",
+        "36 cm",
+        "72 cm",
+        "216 cm"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Jika 5 buku berharga Rp40.000, harga 8 buku dengan harga satuan sama ...",
+      "o": [
+        "Rp56.000",
+        "Rp60.000",
+        "Rp64.000",
+        "Rp72.000"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Koordinat titik A adalah (2,3). Jika digeser 4 satuan ke kanan dan 2 ke atas, koordinat baru ...",
+      "o": [
+        "(4,5)",
+        "(6,5)",
+        "(6,1)",
+        "(2,5)"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Sebuah lingkaran berjari-jari 7 cm. Dengan π=22/7, kelilingnya ...",
+      "o": [
+        "22 cm",
+        "44 cm",
+        "88 cm",
+        "154 cm"
+      ],
+      "a": 1
+    }
+  ],
+  "version": 1,
+  "updatedAt": "2026-12-19T14:58:15.468Z"
+}
