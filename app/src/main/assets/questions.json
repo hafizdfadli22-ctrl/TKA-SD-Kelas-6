@@ -299,6 +299,106 @@
         "siswa tiba siang"
       ],
       "a": 0
+    },
+    {
+      "q": "Bacalah: Nisa membawa botol minum sendiri untuk mengurangi sampah plastik. Tujuan tindakan Nisa adalah ...",
+      "o": [
+        "menambah sampah",
+        "mengurangi penggunaan plastik sekali pakai",
+        "menghemat waktu belajar",
+        "menghindari olahraga"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Kalimat yang menunjukkan hubungan sebab akibat adalah ...",
+      "o": [
+        "Rina membaca buku dan menulis catatan.",
+        "Karena terlambat bangun, Budi tertinggal bus.",
+        "Ayah membeli roti serta susu.",
+        "Mereka bermain di halaman."
+      ],
+      "a": 1
+    },
+    {
+      "q": "Bacalah: Tanaman di halaman layu karena tiga hari tidak disiram. Solusi paling tepat adalah ...",
+      "o": [
+        "memindahkan semua tanaman",
+        "menyiram tanaman secara teratur",
+        "menutup tanaman dengan plastik",
+        "memetik seluruh daun"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Kata berimbuhan yang tepat untuk melengkapi kalimat 'Petani ... padi di sawah' adalah ...",
+      "o": [
+        "tanaman",
+        "menanam",
+        "tertanamkan",
+        "penanaman"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Dalam wawancara, pertanyaan yang baik harus ...",
+      "o": [
+        "jelas dan sesuai topik",
+        "panjang dan berulang",
+        "menyinggung narasumber",
+        "tidak membutuhkan jawaban"
+      ],
+      "a": 0
+    },
+    {
+      "q": "Bacalah: Dina berlatih piano setiap hari. Saat pentas, ia tampil lancar. Kesimpulan yang tepat adalah ...",
+      "o": [
+        "Latihan teratur membantu meningkatkan keterampilan",
+        "Pentas selalu mudah",
+        "Piano tidak perlu dipelajari",
+        "Dina tidak suka musik"
+      ],
+      "a": 0
+    },
+    {
+      "q": "Kalimat yang menggunakan tanda koma dengan tepat adalah ...",
+      "o": [
+        "Setelah makan, Rudi mencuci piring.",
+        "Setelah, makan Rudi mencuci piring.",
+        "Setelah makan Rudi, mencuci piring.",
+        "Setelah makan Rudi mencuci, piring."
+      ],
+      "a": 0
+    },
+    {
+      "q": "Bacalah: Buku digital dapat dibaca melalui telepon pintar atau komputer. Gagasan pendukungnya adalah ...",
+      "o": [
+        "buku digital dapat diakses lewat perangkat elektronik",
+        "semua buku harus dicetak",
+        "telepon pintar hanya untuk bermain",
+        "komputer tidak dapat membaca teks"
+      ],
+      "a": 0
+    },
+    {
+      "q": "Ungkapan 'buah tangan' memiliki arti ...",
+      "o": [
+        "hasil kebun",
+        "oleh-oleh",
+        "pekerjaan tangan",
+        "buah matang"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Kalimat penutup surat undangan yang santun adalah ...",
+      "o": [
+        "Pokoknya harus datang.",
+        "Demikian undangan ini kami sampaikan. Atas kehadirannya, kami ucapkan terima kasih.",
+        "Datang atau tidak terserah.",
+        "Jangan lupa, ya!"
+      ],
+      "a": 1
     }
   ],
   "MTK": [
@@ -551,8 +651,108 @@
         "154 cm"
       ],
       "a": 1
+    },
+    {
+      "q": "Sebuah toko memiliki 240 pensil. Sebanyak 3/8 bagian terjual. Pensil yang terjual adalah ...",
+      "o": [
+        "60",
+        "75",
+        "90",
+        "120"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Keliling persegi panjang 54 cm. Jika panjang 16 cm, lebarnya ...",
+      "o": [
+        "9,5 cm",
+        "11 cm",
+        "13 cm",
+        "22 cm"
+      ],
+      "a": 1
+    },
+    {
+      "q": "Nilai 1,2 + 0,75 adalah ...",
+      "o": [
+        "1,85",
+        "1,95",
+        "2,05",
+        "2,15"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Sebuah keran mengisi 15 liter air setiap 5 menit. Dalam 20 menit air yang terisi ...",
+      "o": [
+        "30 liter",
+        "45 liter",
+        "60 liter",
+        "75 liter"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Sudut yang besarnya lebih dari 90° dan kurang dari 180° disebut ...",
+      "o": [
+        "lancip",
+        "siku-siku",
+        "tumpul",
+        "lurus"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Dari 40 peserta, 30 peserta hadir. Persentase peserta yang hadir adalah ...",
+      "o": [
+        "25%",
+        "50%",
+        "75%",
+        "80%"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Sebuah prisma segitiga memiliki luas alas 24 cm² dan tinggi prisma 10 cm. Volumenya ...",
+      "o": [
+        "34 cm³",
+        "120 cm³",
+        "240 cm³",
+        "480 cm³"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Hasil 4,8 ÷ 0,6 adalah ...",
+      "o": [
+        "0,8",
+        "6",
+        "8",
+        "80"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Panjang pita 5 1/2 meter dipotong 2 3/4 meter. Sisanya ...",
+      "o": [
+        "2 1/4 m",
+        "2 1/2 m",
+        "2 3/4 m",
+        "3 1/4 m"
+      ],
+      "a": 2
+    },
+    {
+      "q": "Sebuah mobil menempuh 90 km dengan 6 liter bensin. Dengan 10 liter pada pemakaian sama, jarak tempuhnya ...",
+      "o": [
+        "120 km",
+        "135 km",
+        "150 km",
+        "180 km"
+      ],
+      "a": 2
     }
   ],
-  "version": 1,
-  "updatedAt": "2026-12-19T14:58:15.468Z"
+  "version": 2,
+  "updatedAt": "2026-12-19T14:58:56.350Z"
 }
