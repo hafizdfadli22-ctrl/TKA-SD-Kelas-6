@@ -107,7 +107,7 @@ q.o.forEach((v,i)=>{let b=document.createElement('button');b.className='option'+
 function next(){if(idx<questions.length-1){idx++;render()}else if(confirm('Selesaikan latihan sekarang?'))finish()}
 function prev(){if(idx>0){idx--;render()}}
 async function finish(){clearInterval(tick);let correct=answers.filter((v,i)=>v===questions[i].a).length;let score=Math.round(correct/questions.length*100);let h=readHistory();const record={student_name:$('nama').value.trim(),subject:subject==='BI'?'Bahasa Indonesia':'Matematika',score:score,correct_answers:correct,total_questions:questions.length};h.push({name:$('nama').value,subject:record.subject,score:score,date:new Date().toLocaleString('id-ID')});localStorage.setItem('tkaHistory',JSON.stringify(h));
-hideSections();$('result').classList.remove('hidden');$('score').textContent=`${correct} dari ${questions.length} benar`;$('detail').textContent=`Peserta: $('nama').value · Nilai: ${score} · Mapel: ${record.subject}`;
+hideSections();$('result').classList.remove('hidden');$('score').textContent=`${correct} dari ${questions.length} benar`;$('detail').textContent=`Peserta: ${$('nama').value} · Nilai: ${score} · Mapel: ${record.subject}`;
 const sync=document.createElement('p');sync.className='muted';sync.textContent='Mengirim hasil ke pemantauan online...';$('detail').after(sync);
 try{await sendResultToCloud(record);sync.textContent='✓ Hasil berhasil tersimpan online dan dapat dipantau guru/orang tua.';sync.style.color='#15803d';}
 catch(e){sync.textContent='! Hasil tersimpan di perangkat, tetapi gagal dikirim online. Periksa koneksi dan konfigurasi Supabase. '+e.message;sync.style.color='#b45309';}}
