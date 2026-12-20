@@ -155,3 +155,47 @@ grant execute on function public.tka_portal_logout(text) to anon,authenticated;
 
 -- Direct table access is disabled; all reads/writes go through token-checked functions.
 revoke all on public.tka_students,public.tka_results from anon,authenticated;
+
+
+-- Account portal v1.0.8: admin can create username/password accounts for students and parents.
+alter table public.tka_portal_accounts drop constraint if exists tka_portal_accounts_role_check;
+alter table public.tka_portal_accounts add constraint tka_portal_accounts_role_check check (role in ('teacher','student','parent'));
+
+insert into public.tka_portal_accounts(username,password_hash,role,display_name)
+values ('admin',crypt('admin123',gen_salt('bf')),'teacher','Admin')
+on conflict (username) do update set password_hash=excluded.password_hash,role='teacher',display_name='Admin';
+
+create or replace function public.tka_portal_create_account(
+ p_token text,p_role text,p_username text,p_password text,p_display_name text,
+ p_class_name text default 'Kelas 6',p_student_id uuid default null
+) returns jsonb
+language plpgsql security definer
+set search_path=public,extensions,pg_temp
+as $$
+declare v_session public.tka_portal_sessions%rowtype; v_student_id uuid;
+begin
+ select * into v_session from public.tka_portal_sessions
+ where token_hash=encode(digest(coalesce(p_token,''),'sha256'),'hex') and expires_at>now();
+ if not found or v_session.role<>'teacher' then raise exception 'Hanya Admin yang dapat membuat akun'; end if;
+ if p_role not in ('student','parent') then raise exception 'Jenis akun tidak valid'; end if;
+ if length(btrim(coalesce(p_username,'')))<3 then raise exception 'Nama pengguna minimal 3 karakter'; end if;
+ if length(coalesce(p_password,''))<6 then raise exception 'Kata sandi minimal 6 karakter'; end if;
+ if length(btrim(coalesce(p_display_name,'')))<2 then raise exception 'Nama lengkap wajib diisi'; end if;
+ if p_role='student' then
+   insert into public.tka_students(student_name,class_name,parent_email)
+   values(btrim(p_display_name),coalesce(nullif(btrim(p_class_name),''),'Kelas 6'),'no-email@local.invalid')
+   returning id into v_student_id;
+ else
+   if p_student_id is null or not exists(select 1 from public.tka_students where id=p_student_id) then
+     raise exception 'Pilih murid yang akan dihubungkan dengan akun orang tua';
+   end if;
+   v_student_id:=p_student_id;
+ end if;
+ insert into public.tka_portal_accounts(username,password_hash,role,display_name,student_id)
+ values(lower(btrim(p_username)),crypt(p_password,gen_salt('bf')),p_role,btrim(p_display_name),
+   case when p_role='parent' then v_student_id else v_student_id end);
+ return jsonb_build_object('created',true,'role',p_role,'student_id',v_student_id,'username',lower(btrim(p_username)));
+end $$;
+
+revoke all on function public.tka_portal_create_account(text,text,text,text,text,text,uuid) from public;
+grant execute on function public.tka_portal_create_account(text,text,text,text,text,text,uuid) to anon,authenticated;
