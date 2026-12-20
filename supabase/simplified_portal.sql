@@ -199,3 +199,8 @@ end $$;
 
 revoke all on function public.tka_portal_create_account(text,text,text,text,text,text,uuid) from public;
 grant execute on function public.tka_portal_create_account(text,text,text,text,text,text,uuid) to anon,authenticated;
+
+-- Allow student accounts to be linked to their own student record.
+alter table public.tka_portal_accounts drop constraint if exists tka_portal_accounts_check;
+alter table public.tka_portal_accounts add constraint tka_portal_accounts_check
+ check ((role in ('student','parent') and student_id is not null) or role='teacher');
