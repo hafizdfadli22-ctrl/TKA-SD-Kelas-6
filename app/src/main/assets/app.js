@@ -124,10 +124,9 @@ async function registerRole(){
   msg.textContent='Pendaftaran berhasil. Periksa email untuk verifikasi, lalu kembali ke menu Masuk.';
  }catch(e){msg.textContent='Gagal mendaftar: '+e.message}
 }
-}
 async function loginStudent(){
  const msg=$('studentLoginMsg');const name=$('studentLoginName').value.trim();const pin=$('studentLoginPin').value.trim();
- if(!name||!/^\\d{6}$/.test(pin)){msg.textContent='Isi nama dan PIN 6 angka yang benar.';return}
+ if(!name||!/^\d{6}$/.test(pin)){msg.textContent='Isi nama dan PIN 6 angka yang benar.';return}
  msg.textContent='Memeriksa akun...';
  try{
   const rows=await fetch(SUPABASE_URL+'/rest/v1/rpc/tka_student_login',{method:'POST',headers:{apikey:SUPABASE_KEY,'Content-Type':'application/json'},body:JSON.stringify({p_student_name:name,p_pin:pin})}).then(async r=>{const t=await r.text();if(!r.ok)throw Error(t||'Gagal login');return JSON.parse(t)});
@@ -158,7 +157,7 @@ function start(s){
 }
 async function addStudent(){
  const name=$('newStudentName').value.trim(),pin=$('newStudentPin').value.trim();
- if(!name||!/^\\d{6}$/.test(pin)){alert('Nama murid dan PIN 6 angka wajib diisi.');return}
+ if(!name||!/^\d{6}$/.test(pin)){alert('Nama murid dan PIN 6 angka wajib diisi.');return}
  try{
   const rows=await api('/rest/v1/tka_students',{method:'POST',headers:{Prefer:'return=representation'},body:JSON.stringify({student_name:name,class_name:$('newStudentClass').value.trim()||'Kelas 6',parent_email:$('newParentEmail').value.trim().toLowerCase()})});
   const student=Array.isArray(rows)?rows[0]:rows;
