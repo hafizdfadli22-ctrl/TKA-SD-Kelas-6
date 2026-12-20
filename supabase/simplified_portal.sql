@@ -123,7 +123,7 @@ begin
  select * into v_session from public.tka_portal_sessions where token_hash=encode(digest(coalesce(p_token,''),'sha256'),'hex') and expires_at>now();
  if not found then raise exception 'Sesi tidak valid atau kedaluwarsa'; end if;
  if v_session.role='teacher' then
-   select coalesce(jsonb_agg(to_jsonb(s) order by s.student_name),'[]'::jsonb) into v_students from public.tka_students s;
+   select coalesce(jsonb_agg(jsonb_build_object('id',s.id,'student_name',s.student_name,'class_name',s.class_name,'created_at',s.created_at) order by s.student_name),'[]'::jsonb) into v_students from public.tka_students s;
    select coalesce(jsonb_agg(to_jsonb(r) order by r.completed_at desc),'[]'::jsonb) into v_results from public.tka_results r;
  else
    select * into v_student from public.tka_students where id=v_session.student_id;
