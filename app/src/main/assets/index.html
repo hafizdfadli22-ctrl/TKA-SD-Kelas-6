@@ -191,20 +191,17 @@ body{background:#edf6ff;color:#17324f}
 </section>
 
 <section id="teacherHome" class="hidden">
-<div class="dash-hero"><div><span class="eyebrow">DASHBOARD GURU</span><h2>Halo, Bapak/Ibu Guru 👋</h2><p>Semangat mengajar hari ini!</p></div><span class="hero-avatar">👩‍🏫</span></div>
-<div class="dash-stats"><div class="dash-stat"><b>32</b><small>Total Murid</small></div><div class="dash-stat"><b>64</b><small>Ujian Selesai</small></div><div class="dash-stat"><b>87,5</b><small>Rata-rata Nilai</small></div></div>
-<div class="panel-card"><h3>Performa Kelas</h3><p>Kelas 6A <b>88,3</b></p><div class="meter"><i style="width:88%"></i></div><p>Kelas 6B <b>86,1</b></p><div class="meter"><i style="width:86%"></i></div><p>Kelas 6C <b>85,2</b></p><div class="meter"><i style="width:85%"></i></div></div>
-<div class="panel-card"><h3>Kelola Pembelajaran</h3><div class="dash-actions"><button onclick="teacherTab('murid')">👥<br>Data Murid</button><button onclick="teacherTab('ujian')">📝<br>Ujian</button><button onclick="teacherTab('laporan')">📊<br>Laporan</button></div><div id="teacherDetail"></div></div>
-<button class="secondary" onclick="backToRoles()">Kembali</button><p class="demo-note">Angka di atas adalah contoh tampilan, belum data live.</p>
-<nav class="bottom-nav"><button onclick="teacherTab('dashboard')"><span>⌂</span>Dashboard</button><button onclick="teacherTab('murid')"><span>♧</span>Murid</button><button onclick="teacherTab('ujian')"><span>▦</span>Ujian</button><button onclick="teacherTab('laporan')"><span>▤</span>Laporan</button><button onclick="backToRoles()"><span>♙</span>Profil</button></nav>
+<div class="dash-hero"><div><span class="eyebrow">DASHBOARD GURU</span><h2>Halo, Bapak/Ibu Guru 👋</h2><p>Pantau hasil latihan murid secara online.</p></div><span class="hero-avatar">👩‍🏫</span></div>
+<div class="dash-stats"><div class="dash-stat"><b>—</b><small>Total Murid</small></div><div class="dash-stat"><b>—</b><small>Ujian Selesai</small></div><div class="dash-stat"><b>—</b><small>Rata-rata Nilai</small></div></div>
+<div class="panel-card"><h3>Kelola Pembelajaran</h3><div class="dash-actions"><button onclick="teacherTab('murid')">👥<br>Data Murid</button><button onclick="teacherTab('ujian')">📝<br>Ujian</button><button onclick="teacherTab('laporan')">📊<br>Laporan</button></div><div id="teacherDetail"><p class="muted">Data akan dimuat setelah login.</p></div></div>
+<button class="secondary" onclick="logoutRole()">Keluar</button>
+<nav class="bottom-nav"><button onclick="teacherTab('dashboard')"><span>⌂</span>Dashboard</button><button onclick="teacherTab('murid')"><span>♧</span>Murid</button><button onclick="teacherTab('ujian')"><span>▦</span>Ujian</button><button onclick="teacherTab('laporan')"><span>▤</span>Laporan</button><button onclick="logoutRole()"><span>♙</span>Keluar</button></nav>
 </section>
 <section id="parentHome" class="hidden">
 <div class="dash-hero parent-hero"><div><span class="eyebrow">AREA ORANG TUA</span><h2>Halo, Ayah/Bunda 👋</h2><p>Pantau perkembangan anak.</p></div><span class="hero-avatar">👨‍👩‍👧</span></div>
-<div class="panel-card"><h3>Profil Anak</h3><p><b>Budi Pratama</b> · Kelas 6A</p></div>
-<h3>Ringkasan Nilai</h3><div class="dash-stats parent-stats"><div class="dash-stat"><b>92</b><small>Bahasa Indonesia</small></div><div class="dash-stat"><b>88</b><small>Matematika</small></div></div>
-<div class="panel-card"><h3>Riwayat Ujian Terbaru</h3><p>📖 Bahasa Indonesia <b>92</b></p><p>🔢 Matematika <b>88</b></p></div>
-<button class="secondary" onclick="backToRoles()">Kembali</button><p class="demo-note">Data di atas adalah contoh tampilan, belum data live.</p>
-<nav class="bottom-nav"><button onclick="showParentTab('beranda')"><span>⌂</span>Beranda</button><button onclick="showParentTab('anak')"><span>♧</span>Anak</button><button onclick="showParentTab('nilai')"><span>▤</span>Nilai</button><button onclick="backToRoles()"><span>♙</span>Profil</button></nav>
+<div class="panel-card"><h3>Data Anak & Hasil Latihan</h3><p class="muted">Informasi hanya ditampilkan untuk anak yang dipasangkan oleh admin/guru.</p></div>
+<button class="secondary" onclick="logoutRole()">Keluar</button>
+<nav class="bottom-nav"><button onclick="showParentTab('beranda')"><span>⌂</span>Beranda</button><button onclick="showParentTab('anak')"><span>♧</span>Anak</button><button onclick="showParentTab('nilai')"><span>▤</span>Nilai</button><button onclick="logoutRole()"><span>♙</span>Keluar</button></nav>
 </section>
 <section id="history" class="card hidden"><div class="row"><h2>Riwayat latihan</h2><button class="secondary" onclick="backHome()">Kembali</button></div><div id="historyList" class="muted">Belum ada latihan yang diselesaikan.</div></section>
 <section id="guide" class="card hidden"><div class="row"><h2>Petunjuk penggunaan</h2><button class="secondary" onclick="backHome()">Kembali</button></div><ol><li>Masukkan nama peserta pada dashboard.</li><li>Pilih Bahasa Indonesia atau Matematika.</li><li>Jawab setiap soal. Gunakan tombol Sebelumnya dan Berikutnya untuk berpindah.</li><li>Waktu pengerjaan adalah 75 menit.</li><li>Tekan Selesaikan untuk melihat nilai. Riwayat tersimpan pada perangkat yang digunakan.</li></ol><p class="muted">Soal merupakan latihan mandiri yang disusun mengikuti cakupan kompetensi, bukan naskah rahasia ujian resmi.</p></section>
