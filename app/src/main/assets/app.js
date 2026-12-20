@@ -38,17 +38,15 @@ function saveName(){$('nama').dataset.saved=$('nama').value;localStorage.setItem
 function init(){ $('nama').value=localStorage.getItem('tkaName')||'';updateStats();$('home').classList.remove('hidden')}
 function updateStats(){const h=readHistory();$('totalTry').textContent=h.length;$('bestScore').textContent=h.length?Math.max(...h.map(x=>x.score)):0}
 function hideSections(){['home','roleInfo','studentHome','teacherHome','parentHome','history','guide','quiz','result'].forEach(id=>$(id).classList.add('hidden'))}
-function openRole(role){
- hideSections();
- if(role==='murid'){$('studentHome').classList.remove('hidden');updateStats();return}
- if(role==='guru'){$('teacherHome').classList.remove('hidden');return}
- $('parentHome').classList.remove('hidden');
-}
-function teacherTab(tab){
- const d=$('teacherDetail');
- const data={dashboard:'<h3>Ringkasan Dashboard</h3><p>Total murid: 32 · Ujian selesai: 64</p>',murid:'<h3>Data Murid</h3><p>Dika Pratama · Kelas 6A</p><p>Nadia Putri · Kelas 6B</p><p>Budi Santoso · Kelas 6A</p>',ujian:'<h3>Daftar Ujian</h3><p>Bahasa Indonesia · 25 soal</p><p>Matematika · 25 soal</p>',laporan:'<h3>Laporan Nilai</h3><p>Rata-rata Kelas 6A: 88,3</p><p>Rata-rata Kelas 6B: 86,1</p>'};
- d.innerHTML=data[tab]||'';
-}
+let authToken='',authRole='',authUser=null;
+async function api(path,options={}){const headers={'apikey':SUPABASE_KEY,'Content-Type':'application/json',...(authToken?{Authorization:'Bearer '+authToken}:{}),...(options.headers||{})};const r=await fetch(SUPABASE_URL+path,{...options,headers});const body=await r.text();let data;try{data=body?JSON.parse(body):null}catch{data=body}if(!r.ok)throw Error(data?.message||data?.msg||'HTTP '+r.status);return data}
+function openRole(role){hideSections();if(role==='murid'){$('studentHome').classList.remove('hidden');updateStats();return}authRole=role==='guru'?'teacher':'parent';$('roleInfo').classList.remove('hidden');$('roleInfoIcon').textContent=authRole==='teacher'?'👩‍🏫':'👨‍👩‍👧';$('roleInfoTitle').textContent=authRole==='teacher'?'Masuk Guru':'Masuk Orang Tua';$('roleInfoText').textContent='Gunakan akun yang telah didaftarkan oleh admin sekolah.';$('roleNote').innerHTML='<label>Email akun</label><input id="roleEmail" type="email" autocomplete="username" placeholder="Email"><label>Kata sandi</label><input id="rolePassword" type="password" autocomplete="current-password" placeholder="Kata sandi"><button onclick="loginRole()">Masuk</button><p id="roleMsg" class="muted"></p>'}
+async function loginRole(){const msg=$('roleMsg');msg.textContent='Memeriksa akun...';try{const data=await api('/auth/v1/token?grant_type=password',{method:'POST',body:JSON.stringify({email:$('roleEmail').value.trim(),password:$('rolePassword').value})});const role=data.user?.app_metadata?.role;if(!['teacher','admin','parent'].includes(role)||(authRole==='teacher'&&!['teacher','admin'].includes(role))||(authRole==='parent'&&role!=='parent'))throw Error('Peran akun tidak sesuai.');authToken=data.access_token;authUser=data.user;hideSections();if(authRole==='teacher'){$('teacherHome').classList.remove('hidden');await loadTeacher()}else{$('parentHome').classList.remove('hidden');await loadParent()}}catch(e){msg.textContent=e.message}}
+async function loadTeacher(){const d=$('teacherDetail');d.innerHTML='<p class="muted">Memuat data...</p>';try{const [results,students]=await Promise.all([api('/rest/v1/tka_results?select=*&order=completed_at.desc&limit=500'),api('/rest/v1/tka_students?select=*&order=student_name.asc')]);const avg=results.length?Math.round(results.reduce((a,x)=>a+Number(x.score),0)/results.length):0;$('teacherHome').querySelector('.dash-stats').innerHTML='<div class="dash-stat"><b>'+students.length+'</b><small>Total Murid</small></div><div class="dash-stat"><b>'+results.length+'</b><small>Ujian Selesai</small></div><div class="dash-stat"><b>'+avg+'</b><small>Rata-rata Nilai</small></div>';d.dataset.results=JSON.stringify(results);d.dataset.students=JSON.stringify(students);teacherTab('dashboard')}catch(e){d.innerHTML='<p class="muted">Gagal memuat data: '+escapeHtml(e.message)+'</p>'}}
+function teacherTab(tab){const d=$('teacherDetail');let results=[],students=[];try{results=JSON.parse(d.dataset.results||'[]');students=JSON.parse(d.dataset.students||'[]')}catch{}if(tab==='murid'){d.innerHTML='<h3>Data Murid & Pemasangan Orang Tua</h3><label>Nama anak</label><input id="newStudentName" placeholder="Nama lengkap murid"><label>Kelas</label><input id="newStudentClass" placeholder="Contoh: 6A"><label>Email akun orang tua</label><input id="newParentEmail" type="email" placeholder="Email orang tua"><button onclick="addStudent()">Simpan pemasangan</button><div id="studentRows">'+(students.map(x=>'<p>'+escapeHtml(x.student_name)+' · '+escapeHtml(x.class_name)+'<br><small>'+escapeHtml(x.parent_email)+'</small></p>').join('')||'<p>Belum ada murid terdaftar.</p>')+'</div>';return}if(tab==='ujian'){d.innerHTML='<h3>Hasil Ujian Terbaru</h3>'+(results.map(x=>'<p>'+escapeHtml(x.student_name)+' · '+escapeHtml(x.subject)+' · <b>'+x.score+'</b></p>').join('')||'<p>Belum ada hasil latihan.</p>');return}if(tab==='laporan'){d.innerHTML='<h3>Laporan Nilai</h3>'+['Bahasa Indonesia','Matematika'].map(sub=>{const a=results.filter(x=>x.subject===sub);return '<p>'+sub+' · '+a.length+' latihan · rata-rata <b>'+(a.length?Math.round(a.reduce((n,x)=>n+Number(x.score),0)/a.length):0)+'</b></p>'}).join('');return}d.innerHTML='<h3>Ringkasan Dashboard</h3><p>Data murid terdaftar: <b>'+students.length+'</b></p><p>Hasil latihan tersimpan: <b>'+results.length+'</b></p><p>Nilai rata-rata: <b>'+(results.length?Math.round(results.reduce((a,x)=>a+Number(x.score),0)/results.length):0)+'</b></p>'}
+async function addStudent(){try{await api('/rest/v1/tka_students',{method:'POST',headers:{Prefer:'return=minimal'},body:JSON.stringify({student_name:$('newStudentName').value.trim(),class_name:$('newStudentClass').value.trim()||'Kelas 6',parent_email:$('newParentEmail').value.trim().toLowerCase()})});alert('Murid berhasil dipasangkan ke akun orang tua.');await loadTeacher();teacherTab('murid')}catch(e){alert('Gagal menyimpan: '+e.message)}}
+async function loadParent(){const d=$('parentHome');d.querySelector('.parent-hero p').textContent='Akun: '+(authUser.email||'Orang tua');try{const students=await api('/rest/v1/tka_students?select=*&order=student_name.asc');const ids=students.map(x=>x.id);let results=[];if(ids.length)results=await api('/rest/v1/tka_results?select=*&student_id=in.('+ids.join(',')+')&order=completed_at.desc&limit=500');d.querySelectorAll('.parent-tab-detail').forEach(x=>x.remove());const panel=document.createElement('div');panel.className='panel-card parent-tab-detail';panel.innerHTML='<h3>Anak yang terhubung</h3>'+(students.map(x=>'<p><b>'+escapeHtml(x.student_name)+'</b> · '+escapeHtml(x.class_name)+'</p>').join('')||'<p>Belum ada anak yang dipasangkan. Hubungi admin/guru.</p>')+'<h3>Hasil latihan</h3>'+(results.map(x=>'<p>'+escapeHtml(x.subject)+' · '+escapeHtml(x.student_name)+' · <b>'+x.score+'</b></p>').join('')||'<p>Belum ada hasil latihan.</p>');d.insertBefore(panel,d.querySelector('.secondary'))}catch(e){const p=document.createElement('p');p.className='muted';p.textContent='Gagal memuat data anak: '+e.message;d.appendChild(p)}}
+function logoutRole(){authToken='';authUser=null;authRole='';backToRoles()}
 
 function studentNav(tab){
  if(tab==='riwayat'){showHistory();return}
@@ -88,14 +86,4 @@ try{await sendResultToCloud(record);sync.textContent='✓ Hasil berhasil tersimp
 catch(e){sync.textContent='! Hasil tersimpan di perangkat, tetapi gagal dikirim online. Periksa koneksi dan konfigurasi Supabase. '+e.message;sync.style.color='#b45309';}}
 init();
 
-function showParentTab(tab){
- const section=$('parentHome');
- const panels={
-  beranda:'<h3>Ringkasan Perkembangan</h3><p>Berikut ringkasan hasil belajar anak.</p>',
-  anak:'<h3>Profil Anak</h3><p><b>Budi Pratama</b> · Kelas 6A</p><p>Status: Aktif belajar</p>',
-  nilai:'<h3>Ringkasan Nilai</h3><p>Bahasa Indonesia <b>92</b> · Sangat Baik</p><p>Matematika <b>88</b> · Baik Sekali</p>'
- };
- let old=section.querySelector('.parent-tab-detail');
- if(!old){old=document.createElement('div');old.className='panel-card parent-tab-detail';section.insertBefore(old,section.querySelector('.secondary'))}
- old.innerHTML=panels[tab]||panels.beranda;
-}
+function showParentTab(tab){const panel=$('parentHome').querySelector('.parent-tab-detail');if(panel)panel.scrollIntoView({behavior:'smooth'})}
