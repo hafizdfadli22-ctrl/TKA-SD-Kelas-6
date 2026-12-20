@@ -87,3 +87,89 @@ catch(e){sync.textContent='! Hasil tersimpan di perangkat, tetapi gagal dikirim 
 init();
 
 function showParentTab(tab){const panel=$('parentHome').querySelector('.parent-tab-detail');if(panel)panel.scrollIntoView({behavior:'smooth'})}
+
+
+// Student PIN login and linked cloud identity (incremental update)
+let studentSession=null;
+function openRole(role){
+ if(role==='murid'){
+  hideSections();
+  $('studentHome').classList.remove('hidden');
+  const w=$('studentHome').querySelector('.welcome');
+  w.innerHTML='<div class="eyebrow">LOGIN PESERTA</div><h2>Masuk sebagai Murid</h2><label>Nama lengkap</label><input id="studentLoginName" autocomplete="name" placeholder="Nama sesuai data guru"><label>PIN 6 angka</label><input id="studentLoginPin" type="password" inputmode="numeric" maxlength="6" placeholder="Masukkan PIN dari guru"><button onclick="loginStudent()">Masuk dan mulai belajar</button><p id="studentLoginMsg" class="muted"></p><p class="muted">PIN diberikan oleh guru. Jika lupa, hubungi guru.</p>';
+  $('studentHome').querySelector('.stats').classList.add('hidden');
+  $('studentHome').querySelector('.section-head').classList.add('hidden');
+  $('studentHome').querySelector('.subjects').classList.add('hidden');
+  $('studentHome').querySelector('.menu-card').classList.add('hidden');
+  return;
+ }
+ authRole=role==='guru'?'teacher':'parent';
+ hideSections();$('roleInfo').classList.remove('hidden');
+ $('roleInfoIcon').textContent=authRole==='teacher'?'👩‍🏫':'👨‍👩‍👧';
+ $('roleInfoTitle').textContent=authRole==='teacher'?'Masuk Guru':'Masuk Orang Tua';
+ $('roleInfoText').textContent='Gunakan akun yang telah didaftarkan oleh admin sekolah.';
+ $('roleNote').innerHTML='<label>Email akun</label><input id="roleEmail" type="email" autocomplete="username" placeholder="Email"><label>Kata sandi</label><input id="rolePassword" type="password" autocomplete="current-password" placeholder="Kata sandi"><button onclick="loginRole()">Masuk</button><p id="roleMsg" class="muted"></p>';
+}
+async function loginStudent(){
+ const msg=$('studentLoginMsg');const name=$('studentLoginName').value.trim();const pin=$('studentLoginPin').value.trim();
+ if(!name||!/^\\d{6}$/.test(pin)){msg.textContent='Isi nama dan PIN 6 angka yang benar.';return}
+ msg.textContent='Memeriksa akun...';
+ try{
+  const rows=await fetch(SUPABASE_URL+'/rest/v1/rpc/tka_student_login',{method:'POST',headers:{apikey:SUPABASE_KEY,'Content-Type':'application/json'},body:JSON.stringify({p_student_name:name,p_pin:pin})}).then(async r=>{const t=await r.text();if(!r.ok)throw Error(t||'Gagal login');return JSON.parse(t)});
+  if(!rows||!rows.length)throw Error('Nama atau PIN salah, atau PIN belum dibuat guru.');
+  studentSession=rows[0];$('nama').value=studentSession.student_name;localStorage.setItem('tkaName',studentSession.student_name);
+  const w=$('studentHome').querySelector('.welcome');w.innerHTML='<div class="eyebrow">DASHBOARD SISWA</div><h2>Halo, '+escapeHtml(studentSession.student_name)+' 👋</h2><p>Kelas '+escapeHtml(studentSession.class_name||'6')+' · Siap berlatih?</p><button class="secondary" onclick="logoutStudent()">Keluar akun</button>';
+  ['stats','section-head','subjects','menu-card'].forEach(c=>$('studentHome').querySelector('.'+c).classList.remove('hidden'));
+  updateStats();
+ }catch(e){msg.textContent=e.message}
+}
+function logoutStudent(){studentSession=null;openRole('murid')}
+function start(s){
+ if(!studentSession){alert('Silakan masuk menggunakan nama dan PIN murid terlebih dahulu.');openRole('murid');return}
+ const name=$('nama');if(!name.value.trim())name.value=studentSession.student_name;
+ const oldStart=window.__tkaStartLegacy;
+ if(oldStart)return;
+ window.__tkaStartLegacy=true;
+ const btns=document.querySelectorAll('.subject-card');btns.forEach(b=>b.disabled=true);
+ (async()=>{try{
+  const response=await fetch('https://raw.githubusercontent.com/hafizdfadli22-ctrl/TKA-SD-Kelas-6/main/app/src/main/assets/questions.json?v='+Date.now(),{cache:'no-store'});
+  if(!response.ok)throw Error('Server soal tidak merespons ('+response.status+').');
+  const onlineBank=await response.json();
+  if(!onlineBank[s]||!Array.isArray(onlineBank[s])||onlineBank[s].length<(s==='BI'?30:25))throw Error('Bank soal online belum lengkap.');
+  subject=s;questions=[...onlineBank[s]].sort(()=>Math.random()-.5).slice(0,s==='BI'?30:25);
+  answers=Array(questions.length).fill(-1);idx=0;remaining=4500;hideSections();$('quiz').classList.remove('hidden');$('subject').textContent=s==='BI'?'Bahasa Indonesia':'Matematika';$('timer').textContent='75:00';render();
+  clearInterval(tick);tick=setInterval(()=>{remaining--;$('timer').textContent=Math.floor(remaining/60)+':'+String(remaining%60).padStart(2,'0');if(remaining<=0)finish()},1000);
+ }catch(e){alert('Gagal mengambil soal online. '+e.message)}finally{btns.forEach(b=>b.disabled=false);window.__tkaStartLegacy=false}})();
+}
+async function addStudent(){
+ const name=$('newStudentName').value.trim(),pin=$('newStudentPin').value.trim();
+ if(!name||!/^\\d{6}$/.test(pin)){alert('Nama murid dan PIN 6 angka wajib diisi.');return}
+ try{
+  const rows=await api('/rest/v1/tka_students',{method:'POST',headers:{Prefer:'return=representation'},body:JSON.stringify({student_name:name,class_name:$('newStudentClass').value.trim()||'Kelas 6',parent_email:$('newParentEmail').value.trim().toLowerCase()})});
+  const student=Array.isArray(rows)?rows[0]:rows;
+  if(!student?.id)throw Error('Data murid tersimpan tetapi ID tidak diterima.');
+  await api('/rest/v1/rpc/tka_set_student_pin',{method:'POST',body:JSON.stringify({p_student_id:student.id,p_pin:pin})});
+  alert('Murid berhasil dibuat dan PIN disimpan. Berikan PIN ini kepada murid.');
+  await loadTeacher();teacherTab('murid');
+ }catch(e){alert('Gagal menyimpan murid/PIN: '+e.message)}
+}
+function teacherTab(tab){
+ const d=$('teacherDetail');let results=[],students=[];
+ try{results=JSON.parse(d.dataset.results||'[]');students=JSON.parse(d.dataset.students||'[]')}catch{}
+ if(tab==='murid'){
+  d.innerHTML='<h3>Tambah Murid & Akun PIN</h3><label>Nama lengkap murid</label><input id="newStudentName" placeholder="Nama lengkap"><label>Kelas</label><input id="newStudentClass" placeholder="Contoh: 6A"><label>PIN murid (6 angka)</label><input id="newStudentPin" type="password" inputmode="numeric" maxlength="6" placeholder="Contoh: 123456"><label>Email akun orang tua</label><input id="newParentEmail" type="email" placeholder="Email orang tua"><button onclick="addStudent()">Simpan murid</button><h3>Daftar Murid</h3>'+(students.map(x=>'<p>'+escapeHtml(x.student_name)+' · '+escapeHtml(x.class_name)+'<br><small>'+escapeHtml(x.parent_email||'Belum ada email orang tua')+'</small></p>').join('')||'<p>Belum ada murid terdaftar.</p>');return
+ }
+ if(tab==='ujian'){d.innerHTML='<h3>Hasil Ujian Terbaru</h3>'+(results.map(x=>'<p>'+escapeHtml(x.student_name)+' · '+escapeHtml(x.subject)+' · <b>'+x.score+'</b></p>').join('')||'<p>Belum ada hasil latihan.</p>');return}
+ if(tab==='laporan'){d.innerHTML='<h3>Laporan Nilai</h3>'+['Bahasa Indonesia','Matematika'].map(sub=>{const a=results.filter(x=>x.subject===sub);return '<p>'+sub+' · '+a.length+' latihan · rata-rata <b>'+(a.length?Math.round(a.reduce((n,x)=>n+Number(x.score),0)/a.length):0)+'</b></p>'}).join('');return}
+ d.innerHTML='<h3>Ringkasan Dashboard</h3><p>Data murid terdaftar: <b>'+students.length+'</b></p><p>Hasil latihan tersimpan: <b>'+results.length+'</b></p><p>Nilai rata-rata: <b>'+(results.length?Math.round(results.reduce((a,x)=>a+Number(x.score),0)/results.length):0)+'</b></p>'
+}
+const __finishLegacy=finish;
+async function finish(){
+ clearInterval(tick);let correct=answers.filter((v,i)=>v===questions[i].a).length;let score=Math.round(correct/questions.length*100);
+ const record={student_id:studentSession?.student_id,student_name:studentSession?.student_name||$('nama').value.trim(),subject:subject==='BI'?'Bahasa Indonesia':'Matematika',score,correct_answers:correct,total_questions:questions.length};
+ let h=readHistory();h.push({name:record.student_name,subject:record.subject,score,date:new Date().toLocaleString('id-ID')});localStorage.setItem('tkaHistory',JSON.stringify(h));
+ hideSections();$('result').classList.remove('hidden');$('score').textContent=correct+' dari '+questions.length+' benar';$('detail').textContent='Peserta: '+record.student_name+' · Nilai: '+score+' · Mapel: '+record.subject;
+ const sync=document.createElement('p');sync.className='muted';sync.textContent='Mengirim hasil ke pemantauan online...';$('detail').after(sync);
+ try{await sendResultToCloud(record);sync.textContent='✓ Hasil berhasil tersimpan online dan dapat dipantau guru/orang tua.';sync.style.color='#15803d'}
+ catch(e){sync.textContent='! Gagal mengirim hasil online: '+e.message;sync.style.color='#b45309'}
+}
