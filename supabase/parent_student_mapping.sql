@@ -12,6 +12,21 @@ create index if not exists tka_students_parent_email_idx
   on public.tka_students (lower(parent_email));
 alter table public.tka_results
   add column if not exists student_id uuid references public.tka_students(id) on delete set null;
+create or replace function public.tka_backfill_student_results()
+returns trigger language plpgsql security definer set search_path = public
+as $
+begin
+  update public.tka_results
+  set student_id = new.id
+  where student_id is null
+    and lower(btrim(student_name)) = lower(btrim(new.student_name));
+  return new;
+end;
+$;
+drop trigger if exists tka_students_backfill_results on public.tka_students;
+create trigger tka_students_backfill_results
+after insert or update of student_name on public.tka_students
+for each row execute function public.tka_backfill_student_results();
 create or replace function public.tka_attach_student()
 returns trigger language plpgsql security definer
 set search_path = public
