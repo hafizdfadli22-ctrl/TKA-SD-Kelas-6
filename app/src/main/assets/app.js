@@ -93,23 +93,29 @@ function showParentTab(tab){const panel=$('parentHome').querySelector('.parent-t
 let studentSession=null;
 function openRole(role){
  if(role==='murid'){
-  hideSections();
-  $('studentHome').classList.remove('hidden');
+  hideSections();$('studentHome').classList.remove('hidden');
   const w=$('studentHome').querySelector('.welcome');
   w.innerHTML='<div class="eyebrow">LOGIN PESERTA</div><h2>Masuk sebagai Murid</h2><label>Nama lengkap</label><input id="studentLoginName" autocomplete="name" placeholder="Nama sesuai data guru"><label>PIN 6 angka</label><input id="studentLoginPin" type="password" inputmode="numeric" maxlength="6" placeholder="Masukkan PIN dari guru"><button onclick="loginStudent()">Masuk dan mulai belajar</button><p id="studentLoginMsg" class="muted"></p><p class="muted">PIN diberikan oleh guru. Jika lupa, hubungi guru.</p>';
-  $('studentHome').querySelector('.stats').classList.add('hidden');
-  $('studentHome').querySelector('.section-head').classList.add('hidden');
-  $('studentHome').querySelector('.subjects').classList.add('hidden');
-  $('studentHome').querySelector('.menu-card').classList.add('hidden');
-  return;
+  ['stats','section-head','subjects','menu-card'].forEach(c=>$('studentHome').querySelector('.'+c).classList.add('hidden'));return;
  }
- authRole=role==='guru'?'teacher':'parent';
- hideSections();$('roleInfo').classList.remove('hidden');
- $('roleInfoIcon').textContent=authRole==='teacher'?'👩‍🏫':'👨‍👩‍👧';
- $('roleInfoTitle').textContent=authRole==='teacher'?'Guru / Admin':'Orang Tua';
- $('roleInfoText').textContent=authRole==='teacher'?'Daftar akun Guru/Admin atau masuk jika sudah punya akun.':'Daftar akun Orang Tua atau masuk jika sudah punya akun.';
- renderRoleAuth('login');
+ authRole=role==='guru'?'teacher':'parent';hideSections();$('roleInfo').classList.remove('hidden');
+ $('roleInfoIcon').textContent=authRole==='teacher'?'🛡️':'👨‍👩‍👧';
+ $('roleInfoTitle').textContent=authRole==='teacher'?'Admin / Guru':'Orang Tua';
+ if(authRole==='teacher'){
+  $('roleInfoText').textContent='Masuk Admin utama menggunakan kata sandi.';
+  $('roleNote').innerHTML='<label>Kata sandi Admin</label><input id="adminPassword" type="password" autocomplete="current-password" placeholder="Masukkan kata sandi Admin"><button onclick="loginAdmin()">Masuk sebagai Admin</button><p id="roleMsg" class="muted"></p>';return;
+ }
+ $('roleInfoText').textContent='Masuk atau daftar akun Orang Tua.';renderRoleAuth('login');
 }
+function loginAdmin(){
+ const msg=$('roleMsg'),password=$('adminPassword')?.value||'';
+ if(password!=='admin123'){msg.textContent='Kata sandi Admin salah.';return}
+ authRole='teacher';authToken='';authUser={id:'local-admin',email:null,user_metadata:{full_name:'Admin utama'},app_metadata:{role:'admin'}};
+ hideSections();$('teacherHome').classList.remove('hidden');
+ $('teacherHome').querySelector('.dash-hero h2').textContent='Halo, Admin utama 👋';
+ $('teacherDetail').innerHTML='<p class="muted">Login Admin berhasil. Akses data online belum diaktifkan untuk login tanpa email. Backend Admin yang aman masih perlu disiapkan agar data murid dan nilai dapat diakses tanpa membuka kunci database di APK.</p>';
+}
+
 function renderRoleAuth(mode){
  const teacher=authRole==='teacher';
  $('roleNote').innerHTML='<div class="row" style="margin-bottom:12px"><button class="'+(mode==='login'?'':'secondary')+'" onclick="renderRoleAuth(\'login\')">Masuk</button><button class="'+(mode==='register'?'':'secondary')+'" onclick="renderRoleAuth(\'register\')">Daftar akun</button></div><label>Email</label><input id="roleEmail" type="email" autocomplete="email" placeholder="Alamat email">'+(mode==='register'?'<label>Nama lengkap</label><input id="roleFullName" autocomplete="name" placeholder="Nama lengkap">':'')+'<label>Kata sandi</label><input id="rolePassword" type="password" autocomplete="'+(mode==='register'?'new-password':'current-password')+'" placeholder="Minimal 8 karakter">'+(mode==='register'?'<button onclick="registerRole()">Buat akun '+(teacher?'Guru / Admin':'Orang Tua')+'</button>':'<button onclick="loginRole()">Masuk</button>')+'<p id="roleMsg" class="muted"></p>'+(mode==='register'&&teacher?'<p class="muted">Catatan: pendaftaran Guru/Admin terbuka. Setiap akun yang mendaftar memiliki hak akses Guru/Admin.</p>':'');
