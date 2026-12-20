@@ -106,9 +106,24 @@ function openRole(role){
  authRole=role==='guru'?'teacher':'parent';
  hideSections();$('roleInfo').classList.remove('hidden');
  $('roleInfoIcon').textContent=authRole==='teacher'?'👩‍🏫':'👨‍👩‍👧';
- $('roleInfoTitle').textContent=authRole==='teacher'?'Masuk Guru':'Masuk Orang Tua';
- $('roleInfoText').textContent='Gunakan akun yang telah didaftarkan oleh admin sekolah.';
- $('roleNote').innerHTML='<label>Email akun</label><input id="roleEmail" type="email" autocomplete="username" placeholder="Email"><label>Kata sandi</label><input id="rolePassword" type="password" autocomplete="current-password" placeholder="Kata sandi"><button onclick="loginRole()">Masuk</button><p id="roleMsg" class="muted"></p>';
+ $('roleInfoTitle').textContent=authRole==='teacher'?'Guru / Admin':'Orang Tua';
+ $('roleInfoText').textContent=authRole==='teacher'?'Daftar akun Guru/Admin atau masuk jika sudah punya akun.':'Daftar akun Orang Tua atau masuk jika sudah punya akun.';
+ renderRoleAuth('login');
+}
+function renderRoleAuth(mode){
+ const teacher=authRole==='teacher';
+ $('roleNote').innerHTML='<div class="row" style="margin-bottom:12px"><button class="'+(mode==='login'?'':'secondary')+'" onclick="renderRoleAuth(\'login\')">Masuk</button><button class="'+(mode==='register'?'':'secondary')+'" onclick="renderRoleAuth(\'register\')">Daftar akun</button></div><label>Email</label><input id="roleEmail" type="email" autocomplete="email" placeholder="Alamat email">'+(mode==='register'?'<label>Nama lengkap</label><input id="roleFullName" autocomplete="name" placeholder="Nama lengkap">':'')+'<label>Kata sandi</label><input id="rolePassword" type="password" autocomplete="'+(mode==='register'?'new-password':'current-password')+'" placeholder="Minimal 8 karakter">'+(mode==='register'?'<button onclick="registerRole()">Buat akun '+(teacher?'Guru / Admin':'Orang Tua')+'</button>':'<button onclick="loginRole()">Masuk</button>')+'<p id="roleMsg" class="muted"></p>'+(mode==='register'&&teacher?'<p class="muted">Catatan: pendaftaran Guru/Admin terbuka. Setiap akun yang mendaftar memiliki hak akses Guru/Admin.</p>':'');
+}
+async function registerRole(){
+ const email=$('roleEmail').value.trim().toLowerCase(),password=$('rolePassword').value,name=$('roleFullName').value.trim(),msg=$('roleMsg');
+ if(!email||!password||password.length<8||(authRole==='teacher'&&!name)){msg.textContent='Lengkapi data. Kata sandi minimal 8 karakter.';return}
+ msg.textContent='Membuat akun...';
+ try{
+  const data=await api('/auth/v1/signup',{method:'POST',body:JSON.stringify({email,password,data:{full_name:name,requested_role:authRole}})});
+  if(data?.session){msg.textContent='Akun berhasil dibuat. Membuka dashboard...';await loginRole();return}
+  msg.textContent='Pendaftaran berhasil. Periksa email untuk verifikasi, lalu kembali ke menu Masuk.';
+ }catch(e){msg.textContent='Gagal mendaftar: '+e.message}
+}
 }
 async function loginStudent(){
  const msg=$('studentLoginMsg');const name=$('studentLoginName').value.trim();const pin=$('studentLoginPin').value.trim();
