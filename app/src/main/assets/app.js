@@ -342,7 +342,7 @@ function showParentTab(tab){
 }
 
 
-let portalData={students:[],results:[]},authToken='',authRole='',authUser=null,studentSession=null;
+portalData={students:[],results:[]};
 async function portalRpc(name,args){
  const r=await fetch(SUPABASE_URL+'/rest/v1/rpc/'+name,{method:'POST',headers:{apikey:SUPABASE_KEY,'Content-Type':'application/json'},body:JSON.stringify(args)});
  const raw=await r.text();let data;try{data=raw?JSON.parse(raw):null}catch{data=raw}
